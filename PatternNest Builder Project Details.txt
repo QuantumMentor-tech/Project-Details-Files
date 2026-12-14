@@ -1,0 +1,98 @@
+- Project ID:
+  patternnest-builder
+
+- Project Name:
+  PatternNest Builder
+
+- Project Type:
+  WordPress Plugin / Visual Website Builder / Theme Builder
+
+-Project Category / Purpose:
+  WordPress Builder
+
+-Status:
+  Working
+
+-Featured:
+  Yes
+
+-Version:
+  1.0.0
+
+-Last Updated Date:
+  2026-06-26
+
+-Created Year:
+  2026
+
+-Short Description:
+  PatternNest Builder is a professional visual WordPress page, theme, form, popup, and template builder with reusable design systems.
+
+-Long Description:
+  PatternNest Builder is a modern WordPress visual builder plugin designed to help users create professional websites without manually writing code. It includes a complete visual editor, drag-and-drop layout system, responsive controls, widgets, global styles, design tokens, frontend rendering, CSS compiler, theme builder, header and footer builder, single and archive templates, display conditions, dynamic content, loop/query builder, WooCommerce builder foundation, template library, reusable global parts, import/export template kits, forms builder, lead capture, popups, coming soon pages, maintenance mode, landing pages, role manager, white label controls, client handoff mode, performance/security testing tools, and licensing/pro publishing foundation. The project is planned as a full professional WordPress builder product that can be used for pages, templates, marketing systems, agency workflows, and future premium features.
+
+-Purpose of this Project:
+  This project was built to create a professional all-in-one WordPress visual builder that can replace multiple separate plugins by combining page building, theme building, forms, popups, WooCommerce templates, reusable design systems, and agency/client tools in one organized plugin. It solves the problem of needing many different tools for layouts, templates, forms, popups, and client handoff by providing one powerful builder system.
+
+-Logo Asset Path:
+  assets/icons/patternnest-builder-logo.png
+
+-Screenshot Previews:
+  assets/screenshots/patternnest-builder-dashboard.png, assets/screenshots/patternnest-builder-editor.png, assets/screenshots/patternnest-builder-theme-builder.png
+
+-Tags / Hashtags:
+  wordpress, builder, theme-builder, visual-editor, templates, plugin
+
+-Current Features:
+* Full 30-step professional project roadmap completed
+* Offline rebuild ZIP package created with all steps from 1 to 30
+* Professional project backup files created in Markdown and TXT format
+* Plugin name, slug, text domain, and branding identity finalized
+* Professional logo concept created for PatternNest Builder
+* Core plugin foundation planned with PHP, React, TypeScript, REST API, and WordPress admin architecture
+* Visual editor shell planned with toolbar, sidebar, canvas, inspector, responsive preview, and editor state
+* Drag-and-drop layout system planned with sections, containers, rows, columns, and widget insertion rules
+* Widget system planned with basic widgets, media widgets, dynamic widgets, WooCommerce widgets, forms, popups, and marketing widgets
+* Responsive editing system planned for desktop, tablet, and mobile views
+* Global styles and design token system planned for colors, typography, spacing, radius, shadows, buttons, and links
+* Save, autosave, undo, redo, and revision system planned
+* Secure frontend rendering engine and CSS compiler planned
+* Theme Builder planned for headers, footers, singles, archives, search, 404, blog, and custom post type templates
+* Display conditions engine planned with include/exclude logic, priority, specificity, and matching previews
+* Dynamic content system planned for site, post, archive, author, user, taxonomy, term, date, and custom field values
+* Loop Builder and Query Builder planned for post grids, archive loops, custom queries, pagination, and empty states
+* WooCommerce Builder foundation planned for single product, shop, product archives, cart, checkout, and my account placeholders
+* Template Library and Reusable Global Parts system planned
+* Import, Export, and Template Kit system planned
+* Forms Builder and Lead Capture system planned with submissions, email notifications, honeypot, rate limiting, and CSV export
+* Popup, Coming Soon, Maintenance, and Landing Page system planned
+* Role Manager, White Label, and Client Handoff Mode planned for agency/client workflows
+* Performance, Security, Compatibility, and Testing system planned
+* Licensing, Pro Version, Publishing, Packaging, and Launch system planned
+
+-Future Features:
+* Build the actual PatternNest Builder plugin from the completed 30-step roadmap
+* Convert the full roadmap into working WordPress plugin files and production code
+* Create a polished admin dashboard, visual editor UI, and live frontend rendering system
+* Add premium starter templates and ready-made website kits
+* Add cloud template library and remote sync in a future version
+* Add advanced WooCommerce product filters, variation swatches, and deeper store builder tools
+* Add advanced form features such as conditional logic, multi-step forms, file uploads, and CRM integrations
+* Add popup analytics, A/B testing, and campaign reporting
+* Add full Pro addon architecture with licensing server integration
+* Prepare WordPress.org free version and premium Pro version for public release
+* Run beta testing, bug fixing, performance audits, security audits, and launch preparation
+
+-How to Use / Installation Guide:
+1. Download or open the PatternNest Builder Offline Rebuild Package ZIP.
+2. Unzip the package on your computer.
+3. Open the README_FIRST.md file to understand the package structure.
+4. Open 04_Local_Agent_Instructions/START_HERE_FOR_LOCAL_AI_AGENT.md and give it to your local AI agent first.
+5. Open 02_Roadmap/FULL_ROADMAP_STEPS_1_TO_30.md and give it to your local AI agent as the full master roadmap.
+6. Ask your local AI agent to start from Step 1 and build the plugin step by step without skipping any phase.
+7. After each step, test the plugin inside a local WordPress environment before moving to the next step.
+8. Keep all generated plugin files inside a folder named patternnest-builder.
+9. Use the plugin slug patternnest-builder and text domain patternnest-builder everywhere.
+10. Use the logo asset path assets/icons/patternnest-builder-logo.png for project branding.
+11. Continue development until all 30 roadmap steps are implemented, tested, optimized, and packaged.
+12. After development is complete, run the full beta testing checklist, launch checklist, security checks, and packaging process before public release.

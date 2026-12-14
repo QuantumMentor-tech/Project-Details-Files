@@ -1,0 +1,92 @@
+--- COPY START ---
+- Project ID:
+advanced-email-cleaner
+
+- Project Name:
+Advanced Email Cleaner
+
+- Project Type:
+Excel Template / Email Cleaning Tool / Offline Utility
+
+-Project Category / Purpose:
+Email Marketing
+
+-Status:
+Completed
+
+-Featured:
+Yes
+
+-Version:
+2.0.0
+
+-Last Updated Date:
+2026-06-26
+
+-Created Year:
+2026
+
+-Short Description:
+A professional Excel-based email cleaning template that removes junk email patterns and separates clean, removed, Gmail, Outlook, and domain emails for email marketing workflows.
+
+-Long Description:
+Advanced Email Cleaner is a professional Excel template and offline email-list cleaning system designed for freelancers, email marketers, SEO workers, lead generation teams, and data-cleaning workflows. It allows the user to paste raw emails or scraped email-like entries into one sheet, automatically normalize them, compare them against a blacklist pattern database, mark each item as KEEP or REMOVE, and separate results into clean copy-ready sheets. The project includes dedicated sheets for Clean Emails, Removed Emails, Gmail Emails, Outlook Emails, Domain Emails, Bad Patterns, Dashboard statistics, and How To Use instructions. It was improved through multiple versions to avoid compatibility problems caused by Excel 365-only formulas such as FILTER(), and the final approach uses helper columns with INDEX/MATCH logic for better older-Excel compatibility. A full offline Master Vault v2.0 ZIP was also created so the project can be continued or rebuilt without internet access using a local AI agent.
+
+-Purpose of this Project:
+This project was built to solve the problem of messy email lists that contain fake emails, placeholder addresses, image-file strings, demo addresses, junk patterns, and unwanted scraped data. It helps clean 10,000+ email entries faster and makes the final email list easier to copy, export, verify, and use for email marketing or outreach.
+
+-Logo Asset Path:
+assets/icons/advanced-email-cleaner-logo.png
+
+-Screenshot Previews:
+assets/screenshots/advanced-email-cleaner-dashboard.png, assets/screenshots/advanced-email-cleaner-template.png
+
+-Tags / Hashtags:
+email, email-marketing, excel-template, data-cleaning, lead-generation, automation
+
+-Current Features:
+* Paste raw email data into the Email Cleaner sheet starting from Column A.
+* Automatically clean emails using lowercase and trim logic.
+* Detect bad emails or junk strings using a Bad Patterns sheet.
+* Show the exact matched bad pattern for each removed entry.
+* Mark every entry as KEEP or REMOVE.
+* Separate clean emails into a dedicated Clean Emails sheet.
+* Separate removed emails into a dedicated Removed Emails sheet.
+* Separate clean Gmail emails into a Gmail Emails sheet.
+* Separate clean Outlook, Hotmail, and Live emails into an Outlook Emails sheet.
+* Separate normal business/domain emails into a Domain Emails sheet.
+* Extract email domains into a separate column.
+* Show dashboard statistics for total, clean, removed, Gmail, Outlook, and domain emails.
+* Includes How To Use instructions inside the workbook.
+* Includes offline backup ZIP files and project documentation.
+* Includes formula guide, bad pattern database, troubleshooting guide, local AI agent prompt, VBA rebuild code, roadmap, and version history inside the Master Vault.
+
+-Future Features:
+* Add automatic duplicate remover and Unique Clean Emails sheet.
+* Add one-click VBA buttons for Process Emails, Clear Input, Export Clean CSV, Export Removed CSV, Export Gmail CSV, and Export Domain CSV.
+* Add optional invalid email format detector.
+* Add optional role-based email filtering such as info@, sales@, support@, and admin@.
+* Add import support for CSV, TXT, and XLSX files.
+* Add export support for XLSX, CSV, and TXT files.
+* Build a full C# WPF desktop app version named Email Cleaner Pro.
+* Add dark professional UI, drag-and-drop import, blacklist manager, and processing progress bar in the desktop version.
+* Add large-list optimization for 50k to 100k+ email records.
+* Add email verification service integration in a future app version.
+
+-How to Use / Installation Guide:
+1. Download or open the latest Advanced Email Cleaner Excel template.
+2. Open the workbook in desktop Microsoft Excel for best compatibility.
+3. Go to the Email Cleaner sheet.
+4. Paste your raw email list into Column A starting from cell A2.
+5. Wait for the formulas to calculate automatically.
+6. If results do not update, press Ctrl + Alt + F9 to force Excel recalculation.
+7. Check Column D to see whether each entry is marked as KEEP or REMOVE.
+8. Check Column C to see which bad pattern caused an entry to be removed.
+9. Go to the Clean Emails sheet to copy only clean emails.
+10. Go to the Removed Emails sheet to review all removed emails.
+11. Use Gmail Emails, Outlook Emails, and Domain Emails sheets to copy separated clean email types.
+12. When copying final results, use Paste Special > Values in a new workbook or CSV file.
+13. To add more bad patterns, open the Bad Patterns sheet and add new patterns in Column A.
+14. For offline continuation, unzip the Email Cleaner Master Vault v2.0 package and give the Local_AI_Agent_Master_Prompt.txt file to your local AI agent.
+15. If Excel formulas fail in older versions, use the VBA code from the Master Vault to recreate or repair the workbook.
+--- COPY END ---

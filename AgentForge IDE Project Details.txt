@@ -1,0 +1,72 @@
+- Project ID:
+agentforge-ide
+
+- Project Name:
+AgentForge IDE
+
+- Project Type:
+Desktop App / AI Tool / IDE
+
+-Project Category / Purpose:
+AI Coding
+
+-Status:
+Working
+
+-Featured:
+Yes
+
+-Version:
+0.1.0
+
+-Last Updated Date:
+2026-06-26
+
+-Created Year:
+2026
+
+-Short Description:
+AgentForge IDE is a DeepSeek-only desktop AI coding workbench designed to help create, edit, review, test, and package software projects safely.
+
+-Long Description:
+AgentForge IDE is a professional desktop AI coding IDE built around a local-first and security-first architecture. It is designed with Electron, React, TypeScript, Node.js runtime, SQLite, Monaco Editor, xterm.js terminal, MCP support, and DeepSeek API integration. The app works as a complete AI-powered development environment where users can open local workspaces, chat with DeepSeek, plan coding tasks, browse and edit files, run approved terminal commands, review AI-proposed code changes through a diff viewer, manage MCP tools safely, generate new projects from templates, test/debug the app, and create final Windows release installers. The project is designed so AI actions never run silently: commands require approval, file edits require review, and risky actions are controlled through permission and audit systems.
+
+-Purpose of this Project:
+The purpose of AgentForge IDE is to create a safe, professional, DeepSeek-powered coding environment that helps developers build apps, websites, extensions, APIs, dashboards, and desktop tools faster. It solves the problem of uncontrolled AI coding by giving the user full review, approval, and security control over commands, file edits, MCP tools, and project generation.
+
+-Logo Asset Path:
+assets/icons/agentforge-ide-logo.png
+
+-Screenshot Previews:
+assets/screenshots/agentforge-ide-preview.png
+
+-Tags / Hashtags:
+ai, coding, ide, deepseek, electron, developer-tool
+
+-Current Features:
+* Complete 22-step professional development roadmap created for building AgentForge IDE from scratch
+* Offline rebuild ZIP kit created with all steps, guides, backup files, and local AI agent prompts
+* DeepSeek-only architecture planned with secure API settings, connection testing, streaming chat, and agent loop
+* Secure Electron architecture planned with typed IPC, preload bridge, local runtime, SQLite, workspace access, and diagnostics
+* Full feature plan prepared for Monaco code editor, terminal, command approval, MCP support, diff review, templates, testing, and Windows installer release
+* Professional dark IDE UI structure planned with activity bar, sidebar, workbench, assistant panel, terminal panel, status bar, and settings pages
+
+-Future Features:
+* Build the full Electron + React + TypeScript desktop application from Step 1 to Step 22
+* Add real DeepSeek streaming chat, agent planning, tool calling, and safe approval-based command execution
+* Add Monaco Editor, workspace explorer, xterm.js terminal, MCP dashboard, diff viewer, and project template generator
+* Add complete testing, diagnostics, crash recovery, release security audit, and Windows installer packaging
+* Add polished app branding, screenshots, release notes, documentation, and Microsoft Store/MSIX preparation
+* Add future advanced upgrades such as Git integration, plugin marketplace, cloud sync, collaboration, and local AI model support
+
+-How to Use / Installation Guide:
+1. Download and unzip the AgentForge IDE Offline Rebuild Kit ZIP file.
+2. Open START_HERE.md and read the project overview, stack, usage guide, and rebuild instructions.
+3. Open STEP_INDEX.md to view all 22 development steps in order.
+4. Give Step 1 to your local AI coding agent and tell it to implement only that step.
+5. After Step 1 is complete, run npm run typecheck, npm run lint, and npm run build.
+6. Fix all errors before continuing to the next step.
+7. Continue one step at a time from Step 2 to Step 22 until the full desktop app is completed.
+8. Configure the DeepSeek API key inside the app only after the secure settings page is implemented.
+9. Use the final Step 22 instructions to create the Windows installer and release package.
+10. Keep the offline backup ZIP safe so the full project can be recreated later without needing the original chat or internet.

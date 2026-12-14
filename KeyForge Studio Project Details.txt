@@ -1,0 +1,119 @@
+- Project ID:
+
+  keyforge-studio
+
+- Project Name:
+
+  KeyForge Studio
+
+- Project Type:
+
+  Desktop App
+
+- Project Category / Purpose:
+
+  License Management
+
+- Status:
+
+  Working
+
+- Featured:
+
+  Yes
+
+- Languages:
+
+  * C# (55%)
+  * XAML / WPF UI (20%)
+  * SQLite SQL (10%)
+  * Entity Framework Core (5%)
+  * JSON (5%)
+  * PowerShell / Inno Setup / Installer Scripts (5%)
+
+- Version:
+
+  1.0.0
+
+- Last Updated Date:
+
+  2026-06-26
+
+- Created Year:
+
+  2026
+
+- Short Description:
+
+  A professional Windows desktop application for generating, validating, managing, and securing software license keys, product activations, developer assets, and application icons.
+
+- Long Description:
+
+  KeyForge Studio is a professional all-in-one Windows desktop toolkit designed for software developers who need a centralized licensing platform for their applications. Built using C#, WPF, MVVM architecture, and SQLite, the application enables developers to register software projects, generate secure cryptographically signed product keys, verify licenses, manage customer information, monitor device activations, revoke or reset licenses, and create professional icon packs for Windows applications, Chrome extensions, mobile apps, and websites. The project also includes encrypted settings management, backup and restore functionality, data export tools, audit logging, reusable license validation libraries, and a modern developer-focused dark interface. It is designed as a long-term licensing platform that can support every current and future application created under the Quantum Mentor ecosystem.
+
+- Purpose of this Project:
+
+  KeyForge Studio was built to provide a single secure licensing platform for every desktop application, browser extension, mobile application, and future software product. Instead of creating separate licensing systems for each project, developers can generate, validate, and manage every software license from one centralized application.
+
+- Logo Asset Path:
+
+  assets/icons/keyforge-studio-logo.png
+
+- Screenshot Previews:
+
+  assets/screenshots/dashboard-overview.png
+  assets/screenshots/app-manager.png
+  assets/screenshots/license-generator.png
+
+- Tags / Hashtags:
+
+  license, activation, security, desktop, developer, productivity
+
+- Current Features:
+
+  * Modern Dashboard with real-time statistics and developer quick actions
+  * Complete App Manager supporting Windows Apps, Chrome Extensions, Mobile Apps, and Web Applications
+  * Secure Product Key & License Generator using cryptographic signing
+  * License Verification Engine with reusable validation library
+  * Device Activation Management with reset, block, remove, and revoke capabilities
+  * Customer Management system with license linking and purchase tracking
+  * Professional Icon Generator supporting PNG, ICO, Chrome Extension, Mobile App, and Favicon exports
+  * SQLite database with automatic initialization and migrations
+  * CSV, XLSX, and JSON export system
+  * Database Backup and Restore Manager
+  * Secure encrypted settings using Windows DPAPI
+  * Audit Log system for licenses, customers, activations, exports, and administration
+  * Modern dark UI built with MVVM architecture
+  * Reusable KeyForge License Validator library for integration into future software projects
+
+- Future Features:
+
+  * Cloud-based License Server with REST API
+  * Online Activation and License Synchronization
+  * Subscription and Recurring License Management
+  * Floating and Enterprise Network Licensing
+  * Team and Organization License Management
+  * Customer Self-Service License Recovery Portal
+  * Automatic Software Update System
+  * Advanced Analytics Dashboard with charts and reports
+  * Plugin Architecture for custom license providers
+  * Multi-language Interface
+  * Microsoft Store deployment support
+  * Cloud Backup and Synchronization
+  * Hardware-based Licensing Profiles
+  * Offline License Package Builder
+
+- How to Use / Installation Guide:
+
+  1. Install KeyForge Studio on Windows using the official installer and launch the application.
+  2. During the first launch, allow the application to create the SQLite database, application folders, and default configuration files automatically.
+  3. Open the Settings page and generate a secure Master Secret Key before generating any product licenses.
+  4. Register your software projects through the App Manager and configure their App IDs and metadata.
+  5. Generate secure product keys using the License Generator for the selected application.
+  6. Link licenses to customers if required and configure activation limits and expiration rules.
+  7. Use the Verification Tester to validate generated product keys before integrating them into your applications.
+  8. Monitor and manage customer device activations through the Activation Manager.
+  9. Create professional application icons using the built-in Icon Generator for Windows, Chrome Extensions, Mobile Apps, and Websites.
+  10. Export project data and customer information whenever required using CSV, XLSX, or JSON.
+  11. Create regular encrypted database backups using the Backup Manager and restore them whenever necessary.
+  12. Integrate the reusable KeyForge License Validator library into all future C# applications to enable secure product key validation across your entire software ecosystem.

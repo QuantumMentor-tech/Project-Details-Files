@@ -1,0 +1,113 @@
+QUANTUM MENTOR-LAB — PROJECT DETAILS ENTRY TEMPLATE
+========================================================================
+--- COPY START ---
+
+- Project ID:
+keyforge-studio
+
+- Project Name:
+KeyForge Studio
+
+- Project Type:
+Desktop App
+
+-Project Category / Purpose:
+License Management
+
+-Status:
+Working
+
+-Featured:
+Yes
+
+-Version:
+1.0.0
+
+-Last Updated Date:
+2026-06-26
+
+-Created Year:
+2026
+
+-Short Description:
+A professional desktop application for creating, managing, validating, and integrating software licenses across all Quantum Mentor applications.
+
+-Long Description:
+KeyForge Studio is the central license management platform for the Quantum Mentor software ecosystem. It is designed to generate secure product licenses, manage products, configure licensing plans, handle trial systems, define feature permissions, and integrate licensing into all current and future desktop applications. The project uses a modular architecture consisting of KeyForge Studio, KeyForge.Licensing.dll, and KeyForge.Licensing.UI.dll, allowing every application to share one secure licensing framework. It supports offline activation, encrypted license storage, RSA digital signatures, machine binding, feature unlocking, trial management, product registry management, and is architected for future cloud licensing, subscription services, customer accounts, and enterprise deployment.
+
+-Purpose of this Project:
+This project was built to eliminate the need to create separate licensing systems for every application. It provides one centralized licensing ecosystem that securely manages activation, validation, feature permissions, and product licensing for all present and future Quantum Mentor software.
+
+-Logo Asset Path:
+assets/icons/keyforge-studio.png
+
+-Screenshot Previews:
+assets/screenshots/keyforge-dashboard.png
+
+-Tags / Hashtags:
+licensing, activation, security, desktop, management, sdk
+
+-Current Features:
+
+* Universal licensing framework for multiple applications
+* Product Registry management
+* Secure license key generator
+* RSA digital signature support
+* AES encrypted local license storage
+* Machine fingerprint and device binding
+* Trial license management
+* Feature permission system
+* License validation engine
+* Universal activation workflow
+* Universal activation window
+* License management dashboard
+* Product management system
+* Customer information support
+* License export functionality
+* License revocation placeholder
+* Feature unlock based on license plans
+* Free, Trial, Personal, Professional, Business, Enterprise and Lifetime plans
+* Local activation support
+* Offline-first licensing architecture
+* Shared Licensing SDK (KeyForge.Licensing.dll)
+* Shared Licensing UI (KeyForge.Licensing.UI.dll)
+* Integration support for all Quantum Mentor applications
+* Security logging and audit framework
+* Deployment and packaging preparation
+* Future-ready cloud licensing architecture
+
+-Future Features:
+
+* Online cloud activation server
+* Customer account portal
+* Subscription billing system
+* Multi-device license synchronization
+* License analytics dashboard
+* Automatic update service
+* Online license revocation
+* Web-based administration panel
+* Payment gateway integration
+* Enterprise organization management
+* API access for third-party applications
+* Offline activation request/response files
+* License transfer between devices
+* Cloud backup and synchronization
+* Global licensing infrastructure
+
+-How to Use / Installation Guide:
+
+1. Open the KeyForge Studio solution in Visual Studio using the Release configuration.
+2. Build the KeyForge Studio project together with KeyForge.Licensing.dll and KeyForge.Licensing.UI.dll.
+3. Configure the Product Registry by adding Product IDs, Product Codes, supported plans, trial settings, and feature maps.
+4. Generate RSA signing keys and securely store the private key inside KeyForge Studio only.
+5. Add your applications to the Product Registry.
+6. Generate license keys for customers using the License Generator.
+7. Integrate KeyForge.Licensing.dll and KeyForge.Licensing.UI.dll into each application.
+8. Configure the application's AppLicenseConfig.json with the correct Product ID and branding information.
+9. Add the Universal Activation Window and License Management Page into the application.
+10. Test activation, validation, trial mode, feature permissions, and license deactivation.
+11. Package the application with the licensing components and required configuration files.
+12. Release the application and manage licenses centrally through KeyForge Studio.
+13. Expand the ecosystem by registering additional applications without rebuilding the licensing framework.
+
+--- COPY END ---

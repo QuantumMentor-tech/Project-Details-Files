@@ -1,0 +1,91 @@
+- Project ID:
+quantum-mentor-world-simple-custom-website
+
+- Project Name:
+Quantum Mentor World Simple Custom Website
+
+- Project Type:
+Custom Website
+
+-Project Category / Purpose:
+Educational Resources
+
+-Status:
+Completed
+
+-Featured:
+Yes
+
+-Languages:
+JavaScript 35%, HTML 25%, CSS 25%, SQL/MySQL 10%, Markdown/Documentation 5%
+
+-Version:
+1.0.0
+
+-Last Updated Date:
+2026-07-07
+
+-Created Year:
+2026
+
+-Short Description:
+A simple custom-built Quantum Mentor World website using HTML, CSS, JavaScript, Node.js, Express.js, and MySQL/MariaDB with XAMPP for local development.
+
+-Long Description:
+Quantum Mentor World Simple Custom Website is the lightweight custom-built version of the Quantum Mentor World platform. It uses plain HTML, CSS, and JavaScript for the frontend, Node.js with Express.js for the backend, and MySQL/MariaDB using XAMPP/phpMyAdmin for local database development. This version includes public resource pages, resource detail pages, search, filters, categories, tags, pagination, admin authentication, admin dashboard, resource CRUD, media upload, contact messages, reports, SEO pages, robots.txt, sitemap.xml, deployment guides, backup guides, and a professional portfolio projects system. It is designed so a local AI agent or developer can recreate the website step by step without needing advanced frameworks.
+
+-Purpose of this Project:
+This project was built to create a practical and easier custom website version of Quantum Mentor World. It solves the problem of complex framework setup by using simple frontend files, Express.js APIs, and MySQL/XAMPP so the project can be built and tested locally.
+
+-Logo Asset Path:
+assets/images/logo.png
+
+-Screenshot Previews:
+assets/screenshots/quantum-mentor-world-home.png, assets/screenshots/quantum-mentor-world-admin-dashboard.png, assets/screenshots/quantum-mentor-world-portfolio.png
+
+-Tags / Hashtags:
+html, css, javascript, nodejs, mysql, xampp
+
+-Current Features:
+* Public website built with HTML, CSS, and JavaScript
+* Backend API built with Node.js and Express.js
+* MySQL/MariaDB database using XAMPP and phpMyAdmin for local development
+* Public resource pages for software, books, tools, games, themes/plugins, watch content, news, and GitHub repositories
+* Search, filters, categories, tags, sorting, and pagination
+* Resource detail pages with safe external link confirmation
+* Admin login, dashboard, resource CRUD, category/tag management, media upload, contact messages, reports, and settings
+* Portfolio projects system with project icons, screenshots, YouTube tutorial embeds, downloads, view buttons, source-code run instructions, and `.exe` install instructions
+
+-Future Features:
+* Server-rendered pages for stronger SEO
+* Advanced role management and two-factor admin login
+* Cloud storage for media and downloadable files
+* Automated backup scheduler
+* Broken-link checker and safety scanner
+* Email notifications for messages and reports
+* Public user accounts and saved resources
+
+-How to Use / Installation Guide:
+1. Download or unzip the Quantum Mentor World Simple Custom Website project folder.
+
+2. Open XAMPP and start Apache and MySQL.
+
+3. Open phpMyAdmin and create/import the database using the SQL files from the database folder.
+
+4. Open the backend folder in a terminal.
+
+5. Run `npm install` to install backend dependencies.
+
+6. Create a `.env` file from `.env.example` and add local MySQL database details.
+
+7. Run `npm run dev` to start the Express backend.
+
+8. Open the frontend folder using VS Code Live Server.
+
+9. Visit public pages such as `index.html`, `software.html`, `books.html`, `tools.html`, `portfolio.html`, and `project-detail.html`.
+
+10. Login to the admin dashboard from `frontend/admin/login.html`.
+
+11. Use the admin dashboard to add resources, projects, screenshots, YouTube tutorials, downloads, and run/install instructions.
+
+12. Before production launch, replace demo credentials, update the production domain, configure real hosting, secure the `.env` file, and confirm that no illegal or unsafe content is published.

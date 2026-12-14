@@ -1,0 +1,63 @@
+Project ID: quantum-mentor-softwares
+Project Name: Quantum Mentor Softwares
+Project Type: Website
+-Project Category / Purpose: Software Library
+-Status: Working
+-Featured: Yes
+-Version: 1.0.0
+-Last Updated Date: 2026-06-30
+-Created Year: 2026
+-Short Description: A provider-agnostic software download/library website for browsing legal software listings, details, categories, requests, and external download sources.
+-Long Description: Quantum Mentor Softwares is a separate software library and download platform designed to list legal software tools with detailed pages, categories, screenshots, features, system requirements, installation notes, tags, and safe external download links. The project starts as a static HTML, CSS, and JavaScript website using js/softwares.js with Netlify deployment, then upgrades into a database-powered admin system. Its architecture is provider-agnostic, meaning it can later work with Supabase, Firebase, Appwrite, Neon, PlanetScale, Airtable, Baserow, NocoDB, Directus, Strapi, PocketBase, or a custom API without rewriting the public UI. The admin upgrade roadmap includes authentication, dashboard layout, software CRUD, media storage, request management, broken-link reports, contact messages, security testing, deployment planning, provider switching, rollback, and production readiness.
+
+-Purpose of this Project: This project was built to create a professional software library where users can search, filter, view, request, and access legal software resources from safe external sources. It solves the problem of managing many software entries manually by preparing a scalable static-first website that can later grow into a full database and admin-powered platform.
+-Logo Asset Path: assets/icons/quantum-mentor-softwares-logo.png
+-Screenshot Previews: assets/screenshots/quantum-mentor-softwares-preview.png
+-Tags / Hashtags: software, downloads, library, admin, database, provider-agnostic
+-Current Features:
+Static website structure with Home, All Softwares, Software Detail, Categories, Request Software, Contact, Privacy Policy, Disclaimer, DMCA, and Terms pages
+Software listing data structure using js/softwares.js
+Search, filter, sort, and Load More planning for large software libraries
+Dynamic All Softwares page architecture through a public data service layer
+Dynamic Software Detail page architecture with safe download links, screenshots, features, requirements, installation steps, tags, related software, and SEO updates
+Provider-agnostic database architecture with static fallback
+Static data migration preparation from js/softwares.js
+Admin authentication foundation with provider placeholders
+Admin dashboard layout and reusable admin shell
+Software CRUD management foundation for add, edit, duplicate, archive, delete, preview, validation, and publishing workflows
+Media storage and screenshot upload foundation with provider-agnostic storage adapters
+Request, broken link, and contact management foundation
+Security, testing, deployment, provider switching, rollback, and production readiness documentation
+Legal safety rules to block cracked, pirated, keygen, patcher, malware, illegal activation, and license-bypass content
+
+-Future Features:
+Connect a real database provider such as Supabase, Firebase, Appwrite, or a custom API
+Enable real admin authentication with roles and permissions
+Enable live software CRUD writes after provider security is configured
+Enable real media uploads through Supabase Storage, Firebase Storage, Cloudinary, S3, or a custom backend
+Enable public request, contact, and broken-link submissions to save in the database
+Add advanced analytics for software views, clicks, downloads, requests, and broken links
+Add automated broken-link checking and safety review queues
+Add admin settings, audit logs, backup/export tools, and provider switching controls
+Add category pages, tag pages, sitemap generation, and advanced SEO
+Add full production deployment with rollback, monitoring, and database backup routines
+
+-How to Use / Installation Guide:
+
+1. Create the static website files using HTML, CSS, and JavaScript, including index.html, softwares.html, software.html, categories.html, request-software.html, contact.html, privacy.html, disclaimer.html, dmca.html, and terms.html.
+
+2. Add software data inside js/softwares.js using the approved legal software data structure with fields such as id, slug, name, category, platform, license, version, developer, descriptions, icon, screenshots, features, system requirements, installation steps, download links, official website, tags, and status.
+
+3. Build and test the public pages first with static fallback enabled, then deploy the static version to Netlify.
+
+4. Follow the 12-step Future Database + Admin Upgrade roadmap to add provider-agnostic database architecture, schema planning, migration tools, public data services, dynamic pages, authentication, dashboard, CRUD, media storage, request management, security testing, and deployment planning.
+
+5. Keep activeProvider set to static until a real database provider is configured and tested.
+
+6. When ready, choose a provider such as Supabase, Firebase, Appwrite, or a custom API, then configure only public-safe frontend values and keep private secrets in secure backend or serverless environment variables.
+
+7. Run the migration validation tools before importing software data into the chosen provider.
+
+8. Enable admin authentication only after a real provider and role/permission rules are configured.
+
+9. Test all public pages, admin pages, software CRUD flows, media workflows, request/contact/broken-link workflows, security rules, accessibility, performance, SEO, deployment, and rollback before production launch.

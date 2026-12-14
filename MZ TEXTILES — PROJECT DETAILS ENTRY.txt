@@ -1,0 +1,112 @@
+MZ TEXTILES — PROJECT DETAILS ENTRY
+========================================================================
+INSTRUCTIONS:
+1. Copy the template block below for each project you want to add or update.
+2. Fill in the fields after the colons. Do not change the field names.
+3. Save this file (or separate files) in this folder and tell me.
+========================================================================
+- Project ID:
+mz-textiles
+
+- Project Name:
+MZ Textiles
+
+- Project Type:
+Website / Static E-Commerce Storefront
+
+-Project Category / Purpose:
+Home Textiles / E-Commerce
+
+-Status:
+Will Be Working
+
+-Featured:
+No
+
+-Languages:
+HTML5: 35%
+CSS3: 35%
+JavaScript: 30%
+
+-Version:
+1.0.0
+
+-Last Updated Date:
+2026-09-09
+
+-Created Year:
+2026
+
+-Short Description:
+A premium static e-commerce storefront for MZ Textiles featuring sofa covers, chair covers, mattress covers, sofa protectors, product browsing, cart functionality, customer inquiry checkout, and WhatsApp ordering.
+
+-Long Description:
+MZ Textiles is a professional, responsive, static e-commerce website designed for a Pakistan-based home textile brand offering sofa covers, chair covers, mattress covers, sofa protectors, and related furniture-cover products. The website is designed around a social-media-driven customer journey where visitors can arrive from Facebook, Instagram, TikTok, or YouTube, explore product collections, view detailed product information, select available variants and quantities, add products to a cart, review their order, and send an order inquiry through WhatsApp. The project uses a lightweight HTML5, CSS3, and vanilla JavaScript architecture intended for static hosting such as GitHub Pages, Cloudflare Pages, or Netlify, without requiring React, Vue, Bootstrap, Tailwind, a backend, or a database.
+
+-Purpose of this Project:
+The project was built to give MZ Textiles a professional online storefront where customers can discover, inspect, and inquire about home textile products from social-media traffic. It provides a simple purchasing and customer-inquiry journey while keeping the website lightweight and suitable for static hosting.
+
+-Logo Asset Path:
+assets/icons/mz-textiles-logo.png
+
+-Screenshot Previews:
+assets/screenshots/preview1.png
+assets/screenshots/preview2.png
+
+-Tags / Hashtags:
+MZ Textiles, sofa covers, chair covers, mattress covers, sofa protector, home textiles
+
+-Current Features:
+* Premium MZ Textiles brand identity and official logo integration
+* Responsive header, navigation, announcement bar, and mobile navigation
+* Responsive footer and global utility components
+* Homepage hero section with product-focused calls to action
+* Product category discovery for Sofa Covers, Chair Covers, Mattress Covers, and Protectors
+* Featured product collection and reusable product-card system
+* Before-and-after furniture transformation section
+* Why MZ Textiles / value proposition section
+* FAQ and final homepage call-to-action structure
+* Centralized product data architecture
+* Shop page with reusable product grid
+* Product search functionality
+* Category filtering
+* Product sorting
+* Dynamic product detail pages
+* Product image gallery and product information system
+* Product variants and quantity controls where actual product data supports them
+* Centralized cart system using browser LocalStorage
+* Cart drawer and dedicated cart page
+* WhatsApp ordering system
+* Checkout-style customer inquiry flow
+* About, Contact, and policy-page structure
+* SEO and social-sharing foundation
+* Structured-data / JSON-LD support where valid
+* Responsive optimization across mobile, tablet, and desktop layouts
+* Accessibility, performance, security, and final end-to-end QA requirements
+* Static deployment preparation and production release documentation
+
+-Future Features:
+* Complete production implementation of the full 30-step roadmap if not yet implemented
+* Connection of all real production contact, WhatsApp, and social-profile information
+* Addition and maintenance of verified product catalog data
+* Additional verified products and collections as the business grows
+* Improved product photography and additional genuine product previews
+* Future static-site generation enhancements for stronger crawler-visible product SEO
+* Future business-system integrations only if the project architecture and business requirements are intentionally expanded
+
+-How to Use / Installation Guide:
+1. Extract the MZ Textiles project source files from the master offline project package.
+2. Open the project folder in VS Code or another suitable code editor.
+3. Read and follow the MZ Textiles master instructions and agent rules before making implementation changes.
+4. Start with Step 01 of the MZ Textiles development roadmap and execute the steps sequentially through Step 30.
+5. Keep the project architecture based on HTML5, CSS3, and vanilla JavaScript unless the architecture is explicitly changed in the future.
+6. Use the centralized product catalog as the source of truth for all customer-visible product information.
+7. Do not invent prices, stock, ratings, reviews, materials, sizes, colors, shipping terms, warranties, or other business information.
+8. Test each completed step before moving to the next step and preserve all previously working functionality.
+9. Run the complete final QA and deployment-preparation process defined in Step 30.
+10. Host the finished static website on a suitable static-hosting platform such as GitHub Pages, Cloudflare Pages, or Netlify after verifying production configuration.
+11. The complete offline recreation materials are stored in the MZ Textiles Offline Master Package ZIP, which contains the roadmap, step prompts, guides, rules, recovery material, and other recoverable project resources.
+========================================================================
+File Name:
+MZ Textiles Project Details
+========================================================================

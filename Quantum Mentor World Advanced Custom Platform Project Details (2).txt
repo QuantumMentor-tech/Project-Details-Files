@@ -1,0 +1,93 @@
+- Project ID:
+quantum-mentor-world-advanced-custom-platform
+
+- Project Name:
+Quantum Mentor World Advanced Custom Platform
+
+- Project Type:
+Custom Website / Full-Stack Platform
+
+-Project Category / Purpose:
+Resource Platform
+
+-Status:
+Completed
+
+-Featured:
+Yes
+
+-Languages:
+TypeScript 50%, CSS/Tailwind CSS 20%, JavaScript/Node.js 15%, Prisma Schema 7%, SQL/PostgreSQL 5%, HTML/JSX 3%
+
+-Version:
+1.0.0
+
+-Last Updated Date:
+2026-07-07
+
+-Created Year:
+2026
+
+-Short Description:
+An advanced full-stack version of Quantum Mentor World planned with Next.js, TypeScript, Tailwind CSS, NestJS/Node.js API, PostgreSQL, Prisma, Redis, cloud storage, authentication, and a custom admin dashboard.
+
+-Long Description:
+Quantum Mentor World Advanced Custom Platform is the scalable modern full-stack version of Quantum Mentor World. It is planned with a professional architecture using Next.js, TypeScript, and Tailwind CSS for the frontend, NestJS or Node.js API for the backend, PostgreSQL as the database, Prisma as the ORM, Redis for caching, Cloudflare R2 or AWS S3 for storage, Auth.js or JWT for authentication, and a custom-built admin dashboard. This version is intended for a production-grade educational resource platform with stronger SEO, better performance, advanced admin workflows, cloud-ready media storage, structured database management, and scalable long-term upgrades.
+
+-Purpose of this Project:
+This project was built as the advanced future-ready version of Quantum Mentor World. It solves the problem of scalability by using a modern full-stack architecture suitable for large content, admin management, caching, authentication, media storage, and production deployment.
+
+-Logo Asset Path:
+assets/icons/quantum-mentor-world-logo.png
+
+-Screenshot Previews:
+assets/screenshots/quantum-mentor-world-advanced-home.png, assets/screenshots/quantum-mentor-world-advanced-dashboard.png, assets/screenshots/quantum-mentor-world-advanced-resource-detail.png
+
+-Tags / Hashtags:
+nextjs, typescript, postgresql, prisma, dashboard, platform
+
+-Current Features:
+* Advanced architecture plan using Next.js, TypeScript, and Tailwind CSS
+* Backend architecture using NestJS or Node.js API
+* PostgreSQL database structure planning
+* Prisma ORM planning for database models and migrations
+* Redis cache planning for performance optimization
+* Cloudflare R2 or AWS S3 storage planning for files and media
+* Auth.js or JWT authentication planning
+* Custom admin dashboard planning for resources, projects, media, contact messages, reports, and settings
+* Legal and safety rules for safe educational resources only
+
+-Future Features:
+* Server-side rendering and static generation for stronger SEO
+* Advanced admin roles and permissions
+* Cloud media upload with image optimization
+* Automated broken-link checker
+* Advanced analytics dashboard
+* Public user accounts, bookmarks, and saved resources
+* Email notification system for contact messages and reports
+* CDN, queue system, and production monitoring setup
+
+-How to Use / Installation Guide:
+1. Create the frontend using Next.js with TypeScript and Tailwind CSS.
+
+2. Create the backend using NestJS or a Node.js API structure.
+
+3. Set up PostgreSQL as the main production database.
+
+4. Install and configure Prisma ORM.
+
+5. Create Prisma models for users, resources, categories, tags, media, reports, contact messages, settings, and portfolio projects.
+
+6. Configure Redis for caching frequently used public data.
+
+7. Configure Cloudflare R2 or AWS S3 for media and downloadable file storage.
+
+8. Set up Auth.js or JWT authentication for admin login.
+
+9. Build the custom admin dashboard for managing resources, projects, media, reports, contact messages, and settings.
+
+10. Add legal and safety validation so only approved, safe, and legal resources appear publicly.
+
+11. Test frontend, backend, database, authentication, storage, admin workflows, SEO, and public pages.
+
+12. Deploy the frontend, backend, PostgreSQL database, Redis cache, and storage services using secure production environment variables.

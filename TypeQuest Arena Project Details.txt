@@ -1,0 +1,104 @@
+QUANTUM MENTOR-LAB — PROJECT DETAILS ENTRY TEMPLATE
+========================================================================
+INSTRUCTIONS:
+1. Copy the template block below for each project you want to add or update.
+2. Fill in the fields after the colons. Do not change the field names.
+3. Save this file (or separate files) in this folder and tell me.
+========================================================================
+
+- Project ID:
+typequest-arena
+
+- Project Name:
+TypeQuest Arena
+
+- Project Type:
+Website
+
+-Project Category / Purpose:
+Typing Practice
+
+-Status:
+Completed
+
+-Featured:
+Yes
+
+-Languages:
+HTML 30%, CSS 35%, JavaScript 35%
+
+-Version:
+1.0.0
+
+-Last Updated Date:
+2026-07-08
+
+-Created Year:
+2026
+
+-Short Description:
+TypeQuest Arena is a frontend-only gamified typing practice website where users train typing speed, accuracy, consistency, ranks, levels, rewards, achievements, missions, and progress locally in the browser.
+
+-Long Description:
+TypeQuest Arena is a complete frontend-only gamified typing practice website built with HTML, CSS, and JavaScript. It helps users improve typing speed, accuracy, rhythm, and consistency through role-based practice modes, real-time typing validation, WPM calculation, accuracy tracking, scoring, timer challenges, difficulty levels, XP, level progression, rank stars, shield power, rewards, achievements, daily missions, streaks, mistake review, weak key analysis, privacy-safe sharing, settings, and JSON export/import progress backup. The project uses browser localStorage only, so it does not require a backend, database, login, signup, email, password, API, or cloud sync. It is designed to run as a static website by opening index.html or hosting the project on any static hosting platform.
+
+-Purpose of this Project:
+The purpose of TypeQuest Arena is to make typing practice more engaging, structured, and game-like for students, developers, content writers, bloggers, article writers, and general users. It solves the problem of boring typing practice by adding progress tracking, role-based practice, rewards, ranks, missions, streaks, and weak key analysis while keeping the project fully offline-friendly and frontend-only.
+
+-Logo Asset Path:
+assets/logos/typequest-arena-symbol.png
+
+-Screenshot Previews:
+assets/screenshots/typequest-arena-home.png, assets/screenshots/typequest-arena-dashboard.png, assets/screenshots/typequest-arena-typing-arena.png
+
+-Tags / Hashtags:
+typing, practice, gamified, frontend, productivity, education
+
+-Current Features:
+* Frontend-only website built with HTML, CSS, and JavaScript
+* Dark premium gaming-style dashboard UI
+* Local profile system using browser localStorage
+* Role-based practice modes for Student, Developer/Coder, Content Writer, Blogger, and Article Writer
+* Typing Arena with real-time typing validation
+* Correct, incorrect, current, and pending character highlighting
+* Timer and challenge system with start, pause, resume, reset, time-up, and next challenge controls
+* WPM, accuracy, score, elapsed time, and final result calculations
+* Difficulty system with Beginner, Normal, Expert, and Master modes
+* XP and Level system from Level 1 to Level 1000
+* Rank and star system with Brown, Platinum, Gold, Diamond, Expert, Master, and Grandmaster tiers
+* Rank Shield Power system with shield gain, shield loss, shield break, and star protection
+* Rewards system with titles, themes, avatar frames, badges, banners, and keyboard skins
+* Achievements system with unlock conditions, rarity labels, and unlock dates
+* Level Map and Level History system
+* Daily Missions and Streak system
+* Mistake Review and Weak Key Analysis system
+* Privacy-safe Share Achievement system using Web Share API, clipboard fallback, and manual copy fallback
+* Settings page with appearance, accessibility, typing preferences, sound preferences, privacy notices, and reset options
+* JSON Export / Import Progress system for local backup and future app transfer
+* Future App page explaining desktop/mobile app vision and JSON progress transfer
+* Responsive design polish for desktop, tablet, and mobile
+* Final testing and static deployment preparation
+
+-Future Features:
+* Build an actual desktop app version that can import the website JSON progress backup
+* Build an actual mobile app version for quick typing drills, streak checks, and progress review
+* Add AI typing coach suggestions based on weak keys and mistake patterns
+* Add more typing challenge packs for coding, essays, blogs, articles, and exam-style practice
+* Add more themes, keyboard skins, badges, banners, and avatar frames
+* Add optional advanced local analytics without storing typed text or raw input
+* Add optional printable or downloadable progress reports
+* Add more accessibility options and keyboard layout options
+
+-How to Use / Installation Guide:
+1. Download or copy the complete TypeQuest Arena project folder.
+2. Keep the folder structure unchanged, including index.html, css folder, js folder, and assets folder.
+3. Open index.html in a modern browser to run the website locally.
+4. If the browser blocks ES module loading from direct file opening, run a static local server such as: python -m http.server 8080
+5. Open http://localhost:8080 in the browser if using the static local server.
+6. Create a local profile from the Profile page.
+7. Choose a practice mode from the Practice Modes page.
+8. Open the Typing Arena and start typing challenges.
+9. Complete sessions to earn XP, levels, ranks, stars, rewards, achievements, daily mission progress, and streaks.
+10. Use the Settings page to adjust appearance, accessibility, typing preferences, privacy reminders, and local profile reset options.
+11. Use the Export / Import section in Settings to download or restore a JSON progress backup.
+12. Use the Future App page to understand how the JSON backup can later transfer progress into a future desktop or mobile app.

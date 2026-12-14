@@ -1,0 +1,87 @@
+QUANTUM MENTOR-LAB — PROJECT DETAILS ENTRY
+========================================================================
+NOTE:
+Only one project was found in this chat: Data Nest Secure Vault.
+========================================================================
+
+- Project ID:
+  data-nest-secure-vault
+
+- Project Name:
+  Data Nest Secure Vault
+
+- Project Type:
+  Desktop App
+
+-Project Category / Purpose:
+  Data Management
+
+-Status:
+  Working
+
+-Featured:
+  Yes
+
+-Languages:
+  C# 70%, XAML 20%, SQL/SQLite 7%, JSON/Configuration 3%
+
+-Version:
+  1.0.0
+
+-Last Updated Date:
+  2026-07-07
+
+-Created Year:
+  2026
+
+-Short Description:
+  A secure offline Windows desktop vault app for storing, organizing, searching, backing up, importing, exporting, and protecting personal and professional data.
+
+-Long Description:
+  Data Nest Secure Vault is a professional offline Windows desktop application designed to store, organize, search, edit, protect, import, export, backup, and restore important personal and professional information in one secure local system. Built with C#, WPF, SQLite, and MVVM architecture, the app is planned with a futuristic dark-mode interface, dynamic category-based forms, master password authentication, AES-256 encryption, smart search and filtering, secure vault protection, activity logs, category management, tag management, encrypted .dnbackup backup support, and XLSX, CSV, and TXT import/export tools. It can be used to manage AI tools, websites, software records, source code references, YouTube ideas, notes, passwords, banking details, social media accounts, personal records, and custom data categories while keeping sensitive information protected offline.
+
+-Purpose of this Project:
+  This project was built to solve the problem of scattered important data stored across browsers, Excel files, notebooks, random folders, and text documents. It gives users one secure offline system where they can organize useful information, protect private records, search quickly, and create encrypted backups without depending on internet access.
+
+-Logo Asset Path:
+  assets/icons/data-nest-secure-vault-logo.png
+
+-Screenshot Previews:
+  assets/screenshots/data-nest-dashboard.png, assets/screenshots/data-nest-secure-vault.png, assets/screenshots/data-nest-backup-restore.png
+
+-Tags / Hashtags:
+  desktop-app, data-vault, security, productivity, sqlite, csharp
+
+-Current Features:
+  * Complete 20-step professional development roadmap from project setup to release build
+  * Offline Windows desktop app architecture using C#, WPF, SQLite, MVVM, services, repositories, and dependency injection
+  * Dynamic category-based form system planned for AI Tools, Websites, Social Media, Banking, Passwords, Source Code, Software, YouTube Ideas, Notes, Personal data, Other records, and custom categories
+  * Secure vault system planned with master password protection, BCrypt hashing, AES-256 encryption, sensitive field masking, show/hide controls, clipboard auto-clear, and auto-lock behavior
+  * Local SQLite database structure planned with Entries, EntryFields, Categories, CategoryFields, Tags, EntryTags, ActivityLogs, AppSettings, BackupHistory, SearchHistory, SavedSearches, and EntryDrafts tables
+  * Encrypted .dnbackup backup and restore system planned with emergency backup before restore, restore validation, merge/replace restore modes, and duplicate handling
+  * Category-based XLSX, CSV, and TXT export system planned with sensitive data hidden by default and master password confirmation for sensitive export
+  * Smart XLSX, CSV, and TXT import system planned with header detection, smart field matching, manual mapping, import preview, validation, duplicate handling, batch import, and sensitive field encryption
+  * Dashboard, search, filters, tags, favorites, pinned entries, activity logs, settings, category manager, tag manager, trash system, UI polish, testing, and installer packaging planned
+  * Master offline project backup ZIP created with all steps, guides, database schema, security rules, category templates, portfolio info, and local AI agent instructions
+
+-Future Features:
+  * Full working Windows desktop app source code built from the 20-step roadmap
+  * Release-ready installer, portable build, documentation, screenshots, test report, and known issues list
+  * Advanced dashboard analytics with data health warnings, duplicate detection insights, category charts, backup reminders, and smart recommendations
+  * Optional local AI assistant for offline searching, summarizing, organizing, and suggesting categories for saved records
+  * Cloud sync or encrypted external backup option if future versions need cross-device access
+  * License system integration for free/pro versions and future commercial release
+
+-How to Use / Installation Guide:
+  1. Download or build the Data Nest Secure Vault Windows desktop application from the final release package.
+  2. Run the installer file named DataNestSecureVault_Setup_v1.0.0.exe or open the portable build if available.
+  3. Launch the app and create a strong master password on first startup.
+  4. Use the Dashboard to view quick stats, security status, recent entries, backup status, and quick actions.
+  5. Open Add Entry, select a category, and fill in the dynamic form fields for AI tools, websites, passwords, banking data, notes, YouTube ideas, software, source code, or custom records.
+  6. Use Secure Vault to manage private records such as passwords, banking details, social media credentials, personal information, and software activation keys.
+  7. Use Search and Filters to find saved records by title, category, tags, notes, description, favorite status, pinned status, dates, and safe field values.
+  8. Use Backup & Restore to create encrypted .dnbackup files and restore data safely when moving to another computer or recovering from data loss.
+  9. Use Export Data to export selected categories or all categories into XLSX, CSV, or TXT files, with sensitive data hidden by default.
+  10. Use Import Data to import XLSX, CSV, or structured TXT files using smart field matching, manual mapping, validation, preview, and duplicate handling.
+  11. Use Settings to manage appearance, security preferences, auto-lock, clipboard timeout, backup location, import/export preferences, activity log retention, database maintenance, categories, tags, and danger-zone reset actions.
+  12. Use the included offline master ZIP backup files if you need to recreate the whole project from scratch with a local AI coding agent.

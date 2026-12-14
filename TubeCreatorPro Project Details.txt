@@ -1,0 +1,115 @@
+# TubeCreatorPro Project Details
+
+- Project ID:
+tubecreatorpro
+
+- Project Name:
+TubeCreatorPro
+
+- Project Type:
+Desktop App
+
+- Project Category / Purpose:
+YouTube Creator Suite
+
+- Status:
+Working
+
+- Featured:
+Yes
+
+- Languages:
+C# (55%)
+WPF/XAML (20%)
+SQL (SQLite) (10%)
+Entity Framework Core (5%)
+Google YouTube Data API & OAuth Integration (5%)
+JSON Configuration & Data Exchange (5%)
+
+- Version:
+2.0.0 (Commercial Development Build)
+
+- Last Updated Date:
+2026-07-07
+
+- Created Year:
+2026
+
+- Short Description:
+A professional AI-powered Windows desktop application that helps YouTube creators manage SEO, analytics, uploads, scheduling, and content planning from one centralized workspace.
+
+- Long Description:
+TubeCreatorPro is an advanced Windows desktop application developed using C#, WPF, MVVM architecture, SQLite, Entity Framework Core, and Google YouTube APIs. It provides a complete creator workflow inside one application, including AI-powered SEO generation, thumbnail prompt generation, secure AI provider management, YouTube OAuth authentication, analytics dashboards, upload management, scheduled publishing, bulk upload automation, multi-workspace support, multi-channel management, creator intelligence tools, competitor analysis, smart content calendar, and publishing planner. The application is designed to provide an offline-first, professional environment for content creators, agencies, educators, and businesses who manage YouTube channels and require a centralized productivity platform.
+
+- Purpose of this Project:
+The purpose of TubeCreatorPro is to replace multiple online tools with one secure desktop application that manages every stage of the YouTube content creation process, from planning and SEO to analytics, uploads, scheduling, and long-term channel management.
+
+- Logo Asset Path:
+assets/icons/tubecreatorpro-logo.png
+
+- Screenshot Previews:
+assets/screenshots/tubecreatorpro/dashboard.png
+assets/screenshots/tubecreatorpro/analytics.png
+assets/screenshots/tubecreatorpro/upload-manager.png
+assets/screenshots/tubecreatorpro/content-calendar.png
+
+- Tags / Hashtags:
+youtube, ai, seo, analytics, creator, desktop
+
+- Current Features:
+* Modern dashboard with creator-focused interface
+* AI provider management (GPT, Gemini, Claude, Grok, DeepSeek, Copilot, Custom Providers)
+* Secure encrypted API key storage using DPAPI
+* AI SEO generator (titles, descriptions, hashtags, tags, hooks, CTA, pinned comments)
+* AI thumbnail prompt generator
+* Generated content history with search, filters, and export
+* Google OAuth 2.0 YouTube authentication
+* Secure YouTube channel connection
+* YouTube analytics synchronization
+* Analytics dashboard with video performance tracking
+* Upload draft management
+* AI-assisted upload metadata generation
+* Direct YouTube video upload
+* Thumbnail upload support
+* Upload progress tracking
+* Scheduled publishing
+* Workspace management
+* Multi-channel management
+* Workspace-specific AI provider configuration
+* Creator Intelligence dashboard
+* SEO analyzer
+* Thumbnail CTR analyzer
+* Competitor research
+* AI-powered growth recommendations
+* Bulk upload automation
+* Smart upload scheduler
+* Smart content calendar
+* AI content idea generator
+* Publishing planner
+* Dark and light theme support
+* SQLite local database
+* Production-ready installer architecture
+
+- Future Features:
+* AI thumbnail image generation inside the application
+* AI script writer and storyboard creator
+* Community post generator
+* Automatic comment assistant
+* Trend discovery engine
+* Advanced keyword difficulty analysis
+* Audience retention insights
+* Team collaboration system
+* Cloud synchronization
+* Cross-device workspace sync
+* Revenue and monetization dashboard
+* Sponsor and campaign management
+* Plugin marketplace
+* Mobile companion application
+* Licensing and subscription management
+* AI voice-over generation
+* AI-powered video editing assistant
+
+- How to Use / Installation Guide:
+1. Install TubeCreatorPro on Windows using the production installer and launch the application.
+2. Configure your preferred AI providers by adding their API keys in the AI Settings section, then connect your YouTube account through Google OAuth.
+3. Synchronize your channel, generate AI-powered SEO content and thumbnail prompts, prepare upload drafts, upload or schedule videos, manage multiple workspaces and channels, monitor analytics, and organize future content using the Smart Content Calendar and Publishing Planner.

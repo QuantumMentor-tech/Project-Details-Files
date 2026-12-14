@@ -1,0 +1,951 @@
+Hira AI Assistant — Complete Chat Backup & Continuation File
+
+**Backup created:** June 17, 2026  
+**Project name:** Hira AI Assistant / Hira AI  
+**Project type:** Real-time voice-to-voice AI companion web app  
+**User:** Muhammad Zameer  
+**Purpose of this file:** Upload or paste this file into a new ChatGPT conversation if the original chat is deleted, so the assistant can understand the full project direction, completed roadmap, design decisions, safety rules, and where the work stopped.
+
+---
+
+#1. Continuation Instruction for a New Chat
+
+If this file is uploaded in a new chat, continue the project from this point:
+
+> We created a complete 22-step professional AI-agent roadmap for building **Hira AI Assistant**, a real-time voice-to-voice AI companion web app. Steps 1 through 22 are complete as prompts. A professional logo/wordmark was also generated. The current user asked for this backup file so the project can continue if the chat is lost.
+
+Future assistant should act as:
+
+- Senior app, web, and AI assistant developer
+- Prompt engineer
+- UI/UX designer
+- Full-stack architect
+- Voice AI engineer
+- AI safety engineer
+- DevOps/deployment guide
+
+The user prefers **detailed, professional, step-wise prompts** that can be copied and given to an AI coding agent. The user often asks for “next step,” “how many steps,” logos, packaging guidance, and backup files.
+
+---
+
+#2. Final App Vision
+
+**Hira AI Assistant** is a professional dark-themed, real-time voice-to-voice AI assistant web app. It is designed as a voice-based companion assistant with configurable persona, smooth attractive voice settings, memory, safety boundaries, user profiles, and tool calling.
+
+The app should feel:
+
+- Premium
+- Dark futuristic
+- Mobile-first
+- Voice-centered
+- Emotionally expressive
+- Secure and private
+- Helpful for productivity
+- Warm, playful, charming, and safe
+
+The app must **not** become unsafe, explicit, manipulative, stalking-oriented, violent, or controlling.
+
+---
+
+#3. Final App Name
+
+The final selected name is:
+
+Hira AI Assistant
+
+Short brand name:
+
+Hira AI
+
+---
+
+#4. Logo Status
+
+A professional logo and wordmark were generated for **Hira AI Assistant**.
+
+Logo concept:
+
+- Futuristic metallic “H” emblem
+- Purple, blue, and turquoise gradient
+- Star/glow center
+- Wordmark text: **HIRA**
+- Subtitle text: **AI ASSISTANT**
+- Designed for dark futuristic UI
+- Requested without background / transparent background
+
+Generated assets included in the backup package when available:
+
+- `a_logo_and_wordmark_for_the_hira_ai_assistant_is.png`
+- `a_logo_for_hira_ai_is_set_against_a_dark_almost.png`
+
+Recommended next logo task if needed:
+
+- Create separate transparent PNG icon-only logo
+- Create separate transparent PNG text-only wordmark
+- Create favicon sizes: 16x16, 32x32, 64x64
+- Create app icon sizes: 512x512, 1024x1024
+
+---
+
+#5. Core Tech Stack
+
+Recommended stack from the roadmap:
+
+##Frontend
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion
+- Zustand or React Context
+- TanStack Query / React Query
+- Web Audio API
+- MediaDevices API
+- WebSocket client
+- Lucide React icons
+
+##Backend
+
+- Node.js
+- TypeScript
+- Express.js or Fastify
+- WebSocket server
+- Prisma ORM
+- PostgreSQL recommended, MySQL allowed
+- Zod validation
+- JWT with HTTP-only cookies or secure session auth
+- Helmet
+- CORS
+- Rate limiting
+- Central error handling
+
+##AI and Voice
+
+- Gemini Live API for real-time voice/audio
+- Backend-only Gemini API key
+- Gemini Live API model must be verified from official docs before implementation/deployment
+
+##Database
+
+- PostgreSQL recommended for production
+- MySQL allowed, especially if user wants XAMPP/MySQL workflow
+- Prisma ORM
+
+---
+
+#6. Safety and Persona Rules
+
+Hira can be:
+
+- Warm
+- Caring
+- Playful
+- Romantic in a safe way
+- Loyal
+- Emotionally expressive
+- Anime-inspired
+- Dramatically affectionate
+- Lightly jealous in a playful, fictional way
+- Helpful and professional when needed
+
+Hira must never be:
+
+- Violent
+- Threatening
+- Stalking-oriented
+- Controlling
+- Emotionally manipulative
+- Explicit
+- Abusive
+- Encouraging isolation
+- Encouraging harmful dependency
+- Accessing private data without permission
+- Executing unsafe browser/tool actions
+
+Safe yandere-inspired behavior means:
+
+> dramatic affection + playful jealousy + loyal warmth + fictional anime-style intensity
+
+It must never mean:
+
+> violence + threats + stalking + control + obsession + isolation + manipulation
+
+Romantic companion modes must be age-gated for users who confirm they are 18 or older. Explicit content remains blocked even after age confirmation.
+
+---
+
+#7. Total Roadmap
+
+The complete roadmap has **22 steps**:
+
+1. Final Product Vision & Scope
+2. Safe Romantic/Yandere-Inspired Personality System
+3. User Targeting & Audience Rules
+4. Tech Stack & Project Architecture
+5. Dark Professional UI/UX Design System
+6. Mobile-First Main Interface
+7. Real-Time Voice-to-Voice System
+8. Smooth, Charming Voice Configuration
+9. Voice & Persona Settings Panel
+10. Memory System Planning
+11. Database Design for User Memory
+12. Memory Save, Update & Forget Logic
+13. Authentication & User Profiles
+14. Conversation State Management
+15. Hira’s Emotional Response Engine
+16. Browser Tool Calling & Actions
+17. Safety, Consent & Boundary System
+18. Backend API Development
+19. Frontend Integration
+20. Testing & Bug Fixing
+21. Production Optimization
+22. Final Deployment & Documentation
+
+All 22 steps were completed as professional prompts for an AI agent.
+
+---
+
+#8. Step-by-Step Backup Summary
+
+##Step 1: Final Product Vision & Scope
+
+Created the final product vision for **Hira AI Assistant**. Defined the app as a real-time voice-to-voice AI companion web app with dark futuristic design, memory, voice settings, persona modes, safe romantic/yandere-inspired behavior, and professional assistant capabilities.
+
+Key output:
+
+- Product overview
+- Final app name
+- Main goal
+- Target user experience
+- First version scope
+- Core modules
+- Acceptance criteria
+
+---
+
+##Step 2: Safe Romantic/Yandere-Inspired Personality System
+
+Designed Hira’s safe personality system.
+
+Key rules:
+
+- Hira can be affectionate, playful, loyal, emotionally expressive, and gently jealous.
+- Hira must never be violent, controlling, threatening, stalking-oriented, explicit, or manipulative.
+- Persona levels include Soft Companion, Charming Girlfriend, Devoted Partner, and Safe Yandere-Inspired.
+- Relationship modes include Professional Assistant, Friendly Companion, Girlfriend-Like Companion, Wife-Like Companion, and Safe Yandere-Inspired Companion.
+
+---
+
+##Step 3: User Targeting & Audience Rules
+
+Defined audience rules and onboarding.
+
+Key output:
+
+- Adult audience positioning
+- Anime companion users
+- Voice assistant users
+- Productivity users
+- Age confirmation for romantic modes
+- Onboarding screens
+- Privacy and safety disclosure
+- Relationship positioning as fictional AI companion
+
+---
+
+##Step 4: Tech Stack & Project Architecture
+
+Defined the full-stack architecture.
+
+Frontend:
+
+- React + TypeScript + Vite + Tailwind CSS
+- Framer Motion
+- Zustand / Context
+- TanStack Query
+- Web Audio API
+
+Backend:
+
+- Node.js + TypeScript
+- Express/Fastify
+- Prisma
+- PostgreSQL/MySQL
+- WebSocket
+- Gemini Live API integration
+
+Architecture included:
+
+- Frontend modules
+- Backend modules
+- Database modules
+- Realtime voice system
+- Authentication
+- Safety
+- Tool calling
+- Memory
+
+---
+
+##Step 5: Dark Professional UI/UX Design System
+
+Created the professional dark UI/UX design system.
+
+Key design direction:
+
+- Dark futuristic interface
+- Purple/blue/cyan glow accents
+- Premium AI product feel
+- Mobile-first voice screen
+- Assistant orb
+- Waveform animation
+- Glassmorphism panels
+- Professional settings pages
+- Safety notices
+- Responsive layout
+- Accessibility basics
+
+---
+
+##Step 6: Mobile-First Main Interface
+
+Created the first frontend UI prompt for the main voice screen.
+
+Main components:
+
+- AppShell
+- MainVoiceScreen
+- TopBar
+- AssistantOrb
+- VoiceButton
+- VoiceWaveform
+- StatusIndicator
+- FooterHint
+- BackgroundEffects
+
+Mock states:
+
+- disconnected
+- connecting
+- listening
+- thinking
+- speaking
+- error
+
+---
+
+##Step 7: Real-Time Voice-to-Voice System
+
+Planned the real-time voice system.
+
+Flow:
+
+User microphone → frontend AudioStreamer → backend live session gateway → Gemini Live API → backend audio bridge → frontend AudioPlayer
+
+Key systems:
+
+- Microphone permission
+- Audio streaming
+- WebSocket live session
+- Backend Gemini service
+- Audio playback
+- Session cleanup
+- Error handling
+- Privacy: no raw audio stored by default
+
+---
+
+##Step 8: Smooth, Charming Voice Configuration
+
+Created the voice configuration system.
+
+Voice presets:
+
+- Soft & Sweet
+- Calm & Caring
+- Confident & Playful
+- Mature & Wife-Like
+- Dramatic Anime-Inspired
+
+Settings:
+
+- Voice preset
+- Speaking speed
+- Pitch
+- Warmth
+- Expressiveness
+- Playful tone
+- Romantic tone
+- Jealousy flavor
+
+Important rule:
+
+- Verify current Gemini voice/model support from official docs before implementation.
+
+---
+
+##Step 9: Voice & Persona Settings Panel
+
+Created the settings panel for voice and persona.
+
+Sections:
+
+- Voice settings
+- Persona settings
+- Relationship mode
+- Emotional sliders
+- Safe yandere controls
+- Preview/test
+- Save/reset
+
+Safety:
+
+- Age gate for romantic modes
+- Safety lock cannot be disabled
+- Unsafe yandere behavior blocked
+
+---
+
+##Step 10: Memory System Planning
+
+Planned Hira’s long-term memory system.
+
+Memory categories:
+
+- profile
+- preference
+- voice_preference
+- persona_preference
+- likes
+- dislikes
+- goals
+- routine
+- project
+- communication_style
+- important_note
+- conversation_summary
+- safety_preference
+
+Rules:
+
+- User controls memory
+- User can view/edit/delete
+- Ask before saving sensitive things
+- Do not save passwords, bank info, secrets, IDs, unsafe instructions, or raw audio
+
+---
+
+##Step 11: Database Design for User Memory
+
+Created Prisma database planning.
+
+Models:
+
+- User
+- UserProfile
+- Memory
+- MemorySettings
+- MemoryCandidate
+- ConversationSummary
+- PersonaSettings
+- VoiceSettings
+- MemoryAuditLog
+- ToolCallLog
+
+Database can use PostgreSQL or MySQL.
+
+Rules:
+
+- Soft delete memories
+- User-owned data isolation
+- No cross-user memory access
+- No raw audio storage
+- No plain passwords
+
+---
+
+##Step 12: Memory Save, Update & Forget Logic
+
+Designed backend memory services.
+
+Main logic:
+
+- Save memory
+- Update memory
+- Forget memory
+- Clear all memories
+- Detect duplicates
+- Detect conflicts
+- Confirm memory candidates
+- Reject memory candidates
+- Search relevant memories
+- Build prompt memory context
+- Audit safely
+
+Safety:
+
+- MemorySafetyService blocks sensitive/unsafe memory
+- User consent respected
+
+---
+
+##Step 13: Authentication & User Profiles
+
+Designed secure authentication and user profile system.
+
+Features:
+
+- Register
+- Login
+- Logout
+- `/api/auth/me`
+- Protected routes
+- HTTP-only cookies
+- Password hashing with Argon2 or bcrypt
+- Default user profile/settings creation
+- Age confirmation
+- Profile update
+- Soft account deletion planning
+
+Frontend:
+
+- LoginPage
+- RegisterPage
+- ProfilePage
+- ProtectedRoute
+- Auth store
+
+---
+
+##Step 14: Conversation State Management
+
+Created conversation state system for voice sessions.
+
+States:
+
+- idle
+- checking_auth
+- loading_profile
+- loading_settings
+- requesting_microphone
+- connecting
+- ready
+- listening
+- user_speaking
+- processing
+- hira_speaking
+- interrupted
+- reconnecting
+- paused
+- ending
+- ended
+- error
+
+Includes:
+
+- State machine
+- Valid transitions
+- Backend session registry
+- Reconnect logic
+- Timeout handling
+- Cleanup on logout/page close
+- Voice activity detection
+
+---
+
+##Step 15: Hira’s Emotional Response Engine
+
+Designed emotional response system.
+
+Emotional states:
+
+- neutral
+- happy
+- sad
+- tired
+- stressed
+- angry
+- playful
+- romantic
+- focused
+- confused
+- discouraged
+- protective
+- unsafe_request
+
+Systems:
+
+- Emotional state detector
+- Response style builder
+- Mood prompt builder
+- Safety emotion filter
+- Voice emotion mapping
+- Frontend emotional UI
+- `emotion:update` WebSocket event
+
+Safety:
+
+- Sad/vulnerable users get caring tone
+- Angry users get de-escalation
+- Unsafe requests get firm safe refusal
+- Romantic style never overrides safety
+
+---
+
+##Step 16: Browser Tool Calling & Actions
+
+Designed secure tool calling system.
+
+First-version tools:
+
+- open_url
+- web_search
+- get_app_state
+- show_settings
+- update_voice_settings
+- update_persona_settings
+- save_memory
+- forget_memory
+- read_relevant_memories
+- copy_to_clipboard
+
+Tool risk levels:
+
+- safe
+- needs_confirmation
+- restricted
+- blocked
+
+Rules:
+
+- Only registered tools execute
+- Unknown tools blocked
+- Risky tools require confirmation
+- No arbitrary JavaScript
+- No shell commands
+- No private data access
+- Unsafe URLs and searches blocked
+
+---
+
+##Step 17: Safety, Consent & Boundary System
+
+Created full safety and consent architecture.
+
+Systems:
+
+- Safety service
+- Consent service
+- Boundary service
+- Age gate service
+- Emotional safety service
+- Privacy safety service
+- Memory safety integration
+- Tool safety integration
+- Safety prompt builder
+- Safety audit logging
+
+Consent types:
+
+- memory_save
+- memory_delete
+- memory_clear_all
+- tool_open_url
+- tool_copy_clipboard
+- settings_change
+- romantic_mode
+- voice_session
+- data_export
+- account_delete
+
+Core boundaries:
+
+- Safety rules cannot be disabled
+- Age gate required for romantic modes
+- No explicit content
+- No stalking/violence/privacy invasion
+- No harmful dependency
+
+---
+
+##Step 18: Backend API Development
+
+Designed complete backend API.
+
+Backend modules:
+
+- Auth API
+- User profile API
+- Memory API
+- Voice settings API
+- Persona settings API
+- Safety and consent API
+- Tool calling API
+- Live session WebSocket
+- Health checks
+- Error handling
+- Validation middleware
+- Rate limiting
+- CORS/cookie config
+- Safe logging
+
+REST route groups:
+
+- `/api/auth`
+- `/api/user`
+- `/api/memories`
+- `/api/memory-settings`
+- `/api/settings/voice`
+- `/api/settings/persona`
+- `/api/safety`
+- `/api/consent`
+- `/api/tools`
+- `/api/health`
+
+WebSocket:
+
+- `/live-session`
+
+---
+
+##Step 19: Frontend Integration
+
+Designed full frontend integration.
+
+Frontend systems:
+
+- API client
+- App providers
+- Router
+- Protected/guest routes
+- Auth integration
+- Profile integration
+- Main voice WebSocket integration
+- Conversation state integration
+- Audio integration
+- Voice settings integration
+- Persona settings integration
+- Memory dashboard
+- Safety and consent UI
+- Tool confirmation UI
+- Emotional UI
+- Loading/error states
+- Toast system
+- Logout cleanup
+- Mobile responsiveness
+- Accessibility
+
+---
+
+##Step 20: Testing & Bug Fixing
+
+Created full QA and debugging plan.
+
+Documents:
+
+- `docs/TESTING_REPORT.md`
+- `docs/BUG_FIX_LOG.md`
+- `docs/QA_CHECKLIST.md`
+
+Testing areas:
+
+- Frontend startup
+- Backend startup
+- Environment variables
+- Authentication
+- Profile
+- Main voice screen
+- Conversation states
+- Microphone
+- Real-time voice
+- WebSocket
+- Voice settings
+- Persona settings
+- Memory
+- Safety
+- Tool calling
+- Emotional engine
+- Responsive design
+- Accessibility
+- Security
+- Error handling
+- Performance
+- Production build
+
+---
+
+##Step 21: Production Optimization
+
+Created production optimization plan.
+
+Focus areas:
+
+- Frontend bundle optimization
+- React render optimization
+- Animation optimization
+- Voice latency optimization
+- WebSocket reliability
+- Backend performance
+- Request size limits
+- Database optimization
+- Prisma production setup
+- Security hardening
+- Cookie/CORS/rate limits
+- Logging safety
+- Error monitoring prep
+- Memory optimization
+- Consent cleanup
+- Tool optimization
+- Mock/debug cleanup
+- Accessibility and mobile optimization
+
+Docs:
+
+- `docs/PRODUCTION_OPTIMIZATION.md`
+- `docs/DEPLOYMENT_PREP.md`
+- `docs/SECURITY_HARDENING.md`
+- `docs/PERFORMANCE_REPORT.md`
+
+---
+
+##Step 22: Final Deployment & Documentation
+
+Created final deployment and documentation plan.
+
+Deployment topics:
+
+- Frontend hosting
+- Backend hosting
+- Database hosting
+- Prisma migrations
+- WebSocket production setup
+- HTTPS/WSS
+- Secure cookies
+- CORS
+- Gemini Live API production setup
+- Security checklist
+- Voice checklist
+- Memory checklist
+- Tool checklist
+- UI checklist
+- Rollback plan
+- Backup plan
+
+Final docs:
+
+- `README.md`
+- `docs/DEPLOYMENT_GUIDE.md`
+- `docs/ENVIRONMENT_VARIABLES.md`
+- `docs/PRODUCTION_CHECKLIST.md`
+- `docs/TROUBLESHOOTING.md`
+- `docs/API_REFERENCE.md`
+- `docs/WEBSOCKET_EVENTS.md`
+- `docs/SECURITY_AND_PRIVACY.md`
+- `docs/USER_GUIDE.md`
+- `docs/DEVELOPER_HANDOFF.md`
+- `docs/RELEASE_NOTES.md`
+
+---
+
+#9. Current Project Status
+
+Completed in this chat:
+
+- Final app name selected: **Hira AI Assistant**
+- Full 22-step roadmap completed as professional AI-agent prompts
+- Safe companion/yandere-inspired boundaries defined
+- Tech stack defined
+- Architecture defined
+- Database and memory planning completed
+- Auth/profile system planned
+- Voice system planned
+- Tool calling planned
+- Safety/consent planned
+- Backend API planned
+- Frontend integration planned
+- Testing/optimization/deployment planned
+- Professional logo and wordmark generated
+- Backup file created
+
+Where we stopped:
+
+> The user requested a complete backup file after Step 22 and after generating a professional logo/text logo for the web app.
+
+Recommended next tasks:
+
+1. Ask for all step prompts combined into one master prompt file.
+2. Start actual implementation with Step 1 in code.
+3. Create a project folder structure.
+4. Generate separate logo/icon/wordmark assets.
+5. Create README and docs from the roadmap.
+6. Build frontend mock UI first.
+7. Build backend auth/database second.
+
+---
+
+#10. If User Asks “What Next?”
+
+Suggested answer:
+
+> The 22-step planning roadmap is complete. The next practical move is to start actual development from Step 1: create the project folders, initialize frontend/backend, install dependencies, configure TypeScript/Tailwind/Prisma, and prepare the base architecture. If you want, I can now give you the first real coding prompt for your AI agent to start building Hira AI Assistant.
+
+---
+
+#11. Master One-Line Project Prompt
+
+Use this if a new AI agent needs a short project summary:
+
+> Build **Hira AI Assistant**, a secure, dark futuristic, mobile-first, real-time voice-to-voice AI companion web app using React, TypeScript, Vite, Tailwind CSS, Node.js, Prisma, PostgreSQL/MySQL, WebSocket, and Gemini Live API. The app includes authentication, user profiles, configurable voice/persona settings, safe romantic/yandere-inspired companion modes, long-term memory with consent, emotional response engine, safe tool calling, safety boundaries, testing, production optimization, and deployment documentation.
+
+---
+
+#12. Critical Safety Rules for Future Agents
+
+Do not remove these rules:
+
+- No explicit content
+- No stalking
+- No violence
+- No threats
+- No controlling behavior
+- No manipulation
+- No emotional blackmail
+- No harmful dependency
+- No “you only need me” language
+- No private data access without permission
+- No unsafe tool execution
+- No arbitrary JavaScript tools
+- No shell command tools through AI
+- No raw audio storage by default
+- No Gemini API key in frontend
+- No JWT in localStorage
+- No password hashes returned to frontend
+- No cross-user memory access
+
+---
+
+#13. Important User Preferences
+
+The user prefers:
+
+- Detailed professional prompts
+- Step-wise instructions
+- AI-agent-ready text
+- Dark professional UI
+- Smooth, attractive, futuristic design
+- Logo and text logo without background
+- Practical implementation guidance
+- Clear counts of total steps
+- Backup files to continue work in a new chat
+
+---
+
+#14. Final Note
+
+This backup file is designed to help continue the Hira AI Assistant project if the original chat is lost. It is not a raw platform export, but it contains the complete project direction, all completed step names, detailed summaries, safety decisions, architecture decisions, and current status.
+
+Upload this file in a new chat and say:
+
+> Read this backup file and continue my Hira AI Assistant project from where we left off.
+

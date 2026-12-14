@@ -1,0 +1,100 @@
+QUANTUM MENTOR-LAB — PROJECT DETAILS ENTRY
+========================================================================
+
+- Project ID:
+ideaforge-studio
+
+- Project Name:
+IdeaForge Studio
+
+- Project Type:
+Website / AI Tool / Prompt Builder
+
+-Project Category / Purpose:
+Idea Planning
+
+-Status:
+Completed
+
+-Featured:
+Yes
+
+-Languages:
+HTML: 40%
+CSS: 35%
+JavaScript: 25%
+
+-Version:
+1.0.0
+
+-Last Updated Date:
+2026-07-07
+
+-Created Year:
+2026
+
+-Short Description:
+IdeaForge Studio turns rough project ideas into professional AI-ready briefs, prompts, roadmaps, reports, and exportable project documents.
+
+-Long Description:
+IdeaForge Studio is a frontend-only professional website tool built with HTML, CSS, and JavaScript. It helps users transform rough, incomplete, or unclear project ideas into structured AI-ready project briefs. The website guides users through Simple Mode questions, optional Professional Questions, and dynamic project-type-specific questions for websites, desktop apps, mobile apps, Chrome extensions, WordPress themes, WordPress plugins, AI tools, SaaS products, books, and custom projects. It includes a Missing Information Helper system where users can mark unknown answers with “You can suggest me in it.” The tool then generates multiple output styles including Simple GPT Prompt, Professional Project Brief, Developer Roadmap, Boss / Client Report, and AI-Agent Build Prompt. It also supports preview/edit, local autosave, restore, exports, and a saved projects library using browser localStorage.
+
+-Purpose of this Project:
+This project was built to help users explain ideas professionally even when they do not know all technical details. It solves the problem of unclear project planning by turning rough thoughts into organized AI-agent-ready instructions, briefs, and roadmaps.
+
+-Logo Asset Path:
+assets/icons/ideaforge-studio-symbol-logo.png
+
+-Screenshot Previews:
+assets/screenshots/ideaforge-studio-preview1.png
+
+-Tags / Hashtags:
+idea, prompt-builder, ai-tool, project-planning, brief-generator, productivity
+
+-Current Features:
+* Professional dark premium landing page with clear product positioning
+* Project type selection system for Website, Desktop App, Mobile App, Chrome Extension, WordPress Theme, WordPress Plugin, AI Tool, SaaS, Book, and Other
+* Simple Mode wizard for beginner-friendly project idea collection
+* Optional Professional Questions system with shiny unlock button
+* Dynamic project-type-specific question system
+* Missing Information Helper with “I don’t know,” “Suggest this for me,” and “Skip for now” buttons
+* Local autosave, restore banner, reset system, and browser localStorage data safety
+* Project Brief Generator that creates structured AI-ready project documents
+* Multiple output modes: Simple GPT Prompt, Professional Project Brief, Developer Roadmap, Boss / Client Report, and AI-Agent Build Prompt
+* Preview and Edit page for reviewing, editing, copying, resetting, and regenerating output
+* Export system for TXT, MD, Word-compatible DOC, JSON, browser print/save-as-PDF, and copy-ready text
+* Saved Projects Library for saving, reopening, renaming, duplicating, deleting, importing, exporting, searching, filtering, and sorting saved projects
+* Responsive dark UI with professional blue/purple accents
+* Full offline rebuild package and master vault ZIP for recreating the project from scratch
+* Professional symbol logo included with multiple icon sizes and favicon
+
+-Future Features:
+* Add optional backend version with real user accounts and cloud sync
+* Add AI API integration for live suggestions, automatic improvement, and smart project recommendations
+* Add real DOCX/PDF generation with advanced formatting
+* Add team collaboration and shareable project links
+* Add project templates for specific niches like SaaS, books, extensions, desktop apps, and WordPress tools
+* Add multilingual support for global users
+* Add dashboard analytics for saved briefs, exports, and completion quality
+* Add drag-and-drop project organization and folders in the saved library
+* Add theme customization and branding presets
+* Add direct export to Google Drive, Notion, GitHub, or email
+
+-How to Use / Installation Guide:
+1. Download or unzip the IdeaForge Studio project folder.
+2. Open the project folder and make sure it contains index.html, css, js, assets, docs, and README.md.
+3. Open index.html directly in a modern browser such as Chrome, Edge, or Firefox.
+4. Click the start button on the landing page to begin creating a project brief.
+5. Select the project type such as Website, Desktop App, Chrome Extension, AI Tool, SaaS, Book, or Other.
+6. Continue with Simple Mode, which is selected by default.
+7. If deeper planning is needed, click the shiny “Unlock Professional Questions” button.
+8. Answer the guided questions step by step.
+9. If you do not know an answer, use “I don’t know,” “Suggest this for me,” or “Skip for now.” The system will mark that field as “You can suggest me in it.”
+10. Complete the project-specific dynamic questions.
+11. Generate the project brief.
+12. Choose the required output mode: Simple GPT Prompt, Professional Project Brief, Developer Roadmap, Boss / Client Report, or AI-Agent Build Prompt.
+13. Open the Preview and Edit page to review and improve the generated output.
+14. Export the final output as TXT, MD, DOC, JSON, browser print/save-as-PDF, or copy-ready text.
+15. Save the project to the local Saved Projects Library if you want to continue later.
+16. To deploy online, upload the static project files to Netlify, GitHub Pages, Vercel static hosting, Hostinger, or cPanel.
+17. To recreate the project from scratch offline, unzip the Ultimate Master Vault ZIP and start with 01_START_HERE/MASTER_VAULT_INDEX.md.

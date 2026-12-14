@@ -1,0 +1,105 @@
+QUANTUM MENTOR-LAB — PROJECT DETAILS ENTRY TEMPLATE
+========================================================================
+INSTRUCTIONS:
+1. Copy the template block below for each project you want to add or update.
+2. Fill in the fields after the colons. Do not change the field names.
+3. Save this file (or separate files) in this folder and tell me.
+========================================================================
+
+- Project ID:
+qm-office
+
+- Project Name:
+QM Office
+
+- Project Type:
+Desktop App
+
+-Project Category / Purpose:
+Productivity
+
+-Status:
+Working
+
+-Featured:
+Yes
+
+-Languages:
+C# 70%, XAML 20%, SQL 5%, JSON 3%, PowerShell 2%
+
+-Version:
+1.0.0
+
+-Last Updated Date:
+2026-07-07
+
+-Created Year:
+2026
+
+-Short Description:
+QM Office is a local-first Windows desktop office suite for documents, spreadsheets, presentations, notes, drawing, math, databases, templates, printing, PDF export, autosave, and recovery.
+
+-Long Description:
+QM Office is a professional Windows desktop productivity suite planned with C# WPF, XAML, MVVM architecture, SQLite local storage, JSON settings, and AppData-based local file management. The project is designed as a lightweight, offline-first office suite with original branding and a premium dark/light UI. It includes modules for QM Notepad, QM Word, QM Excel, QM PowerPoint, QM Draw, QM Calculator, QM Math, QM Notes, QM Database, Microsoft Office file compatibility, Export and Import Center, Templates Library, Print and PDF Export, Low-End PC Optimization, Autosave and Recovery, Help Center, Support pages, accessibility testing, full QA, and final installer packaging. The project planning is completed through all 36 professional development steps, with a full offline rebuild archive created for local AI-agent implementation.
+
+-Purpose of this Project:
+This project was built to create a complete local office/productivity suite that can run on Windows PCs without depending on cloud services, online APIs, telemetry, or Microsoft Office installation. It solves the need for a private, lightweight, all-in-one office tool for writing, spreadsheets, presentations, notes, drawing, math work, database projects, templates, printing, and recovery-safe document workflows.
+
+-Logo Asset Path:
+assets/icons/qm-office-logo.png
+
+-Screenshot Previews:
+assets/screenshots/qm-office-preview1.png, assets/screenshots/qm-office-preview2.png, assets/screenshots/qm-office-preview3.png
+
+-Tags / Hashtags:
+office, productivity, desktop-app, wpf, documents, local-first
+
+-Current Features:
+* Complete 36-step professional development roadmap and implementation prompt plan
+* C# WPF MVVM desktop app architecture plan
+* Local-first SQLite database and JSON settings design
+* QM Notepad module plan for plain text editing
+* QM Word module plan for RTF/TXT rich text editing and future DOCX compatibility
+* QM Excel module plan for CSV/QMBOOK spreadsheets, formulas, sorting, and safe data workflows
+* QM PowerPoint module plan for QMPRES presentations, slides, text, shapes, and export support
+* QM Draw module plan for canvas drawing, shapes, text, undo/redo, and PNG export
+* QM Calculator module plan with standard and scientific calculator features
+* QM Math module plan for equation workspace, symbols, templates, and previews
+* QM Notes module plan with notebooks, sections, pages, tags, search, and local autosave
+* QM Database module plan with QMDB projects, tables, fields, records, forms, queries, and CSV import/export
+* Microsoft Office compatibility layer plan for honest limited DOCX/XLSX/PPTX support
+* Export and Import Center plan for safe format routing and reports
+* Templates Library plan for built-in and user templates
+* Print and PDF Export System plan with real local PDF workflow and no fake PDF files
+* Low-End PC Optimization plan with lazy loading, virtualization, reduced effects, and cache cleanup
+* Autosave and Recovery System plan with local recovery snapshots and Recovery Center
+* Contact, About, Help, and Support pages plan with local help content and privacy-safe support bundle
+* Accessibility and responsive UI testing plan for 900x600 layouts, focus states, labels, tooltips, scrollbars, and theme safety
+* Full app testing and bug fixing plan
+* Final release build and installer plan
+* Full offline rebuild ZIP archive created for local AI-agent use
+
+-Future Features:
+* Actual coding implementation of all 36 planned steps inside the C# WPF project
+* Advanced direct PDF export engine after safe local library/license review
+* More advanced DOCX/XLSX/PPTX compatibility and formatting preservation
+* Optional MSIX package for modern Windows deployment
+* Optional code signing for safer Windows installation experience
+* More built-in templates for Word, Excel, PowerPoint, Notes, Draw, Math, and Database
+* Optional high contrast theme, large text mode, and advanced accessibility improvements
+* Optional advanced performance profiler and startup benchmark tool
+* Optional recovery version timeline and compare recovery versions
+* Optional future AI assistant module only if approved later
+
+-How to Use / Installation Guide:
+1. Download and unzip the QM Office Full Offline Rebuild Archive.
+2. Open the README file inside the archive first.
+3. Open the master rebuild manual named “QM_Office_All_36_Steps_Master_Rebuild_Manual.md”.
+4. Give Step 1 to your local AI coding agent and let it implement only that step.
+5. After Step 1 is completed, build and test the project using the checklist inside that step.
+6. Continue step by step from Step 2 to Step 36 without skipping testing or final reports.
+7. Keep all generated source files inside the planned C# WPF MVVM project structure.
+8. Make sure the app remains local-first, offline-first, dark/light theme-safe, and responsive at 900x600.
+9. Do not allow the coding agent to create fake DOCX, XLSX, PPTX, PDF, ACCDB, MDB, or ONE files.
+10. After all implementation steps are complete, run Step 35 for full QA and bug fixing.
+11. After Step 35 passes with no critical or high bugs, run Step 36 to create the final Release build, portable package, installer, release docs, and checksums.

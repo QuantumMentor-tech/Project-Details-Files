@@ -1,0 +1,82 @@
+- Project ID:
+extension-uninstall-feedback-page
+
+- Project Name:
+Extension Uninstall Feedback Page
+
+- Project Type:
+Website / Chrome Extension Support Page / Static Template
+
+- Project Category / Purpose:
+Extension Feedback
+
+- Status:
+Completed
+
+- Featured:
+Yes
+
+- Version:
+1.0.0
+
+- Last Updated Date:
+2026-06-26
+
+- Created Year:
+2026
+
+- Short Description:
+A reusable dark-themed uninstall feedback page that opens automatically when a user removes a Chrome extension.
+
+- Long Description:
+Extension Uninstall Feedback Page is a professional static HTML, CSS, and JavaScript page designed for Chrome extensions. When a user uninstalls an extension, the extension can open this page automatically using Chrome’s uninstall URL system. The page gives users a clean goodbye message, allows them to report issues or suggestions, invites them to stay connected through a WhatsApp channel, and optionally collects quick feedback through a Netlify-compatible form. It is built as a lightweight, reusable template so the same page can be customized for current and future extensions by changing the brand name, extension name, contact link, WhatsApp link, and hosted Netlify URL.
+
+- Purpose of this Project:
+This project was built to help extension creators understand why users uninstall their extensions and keep communication open with users after removal. It solves the problem of losing users silently by providing a professional feedback and support page that can improve future extension updates.
+
+- Logo Asset Path:
+assets/icons/extension-uninstall-feedback-page-logo.png
+
+- Screenshot Previews:
+assets/screenshots/extension-uninstall-feedback-page-preview.png
+
+- Tags / Hashtags:
+extension, feedback, uninstall, netlify, chrome, support
+
+- Current Features:
+* Dark premium uninstall feedback page built with HTML, CSS, and JavaScript
+* Automatic Chrome extension uninstall page support using chrome.runtime.setUninstallURL()
+* Contact Developer button for issue reports and suggestions
+* WhatsApp Channel button for community updates and user retention
+* Optional Netlify Forms feedback section with uninstall reason and message field
+* Dynamic extension name and version support through URL query parameters
+* Mobile responsive layout for phones, tablets, and desktop screens
+* Accessible buttons, labels, focus states, and semantic HTML structure
+* Offline ZIP backup kit containing prompts, source files, guides, and testing checklists
+* Reusable configuration system for future extension projects
+
+- Future Features:
+* Add Google Forms, Discord, Telegram, and custom support-page link options
+* Add analytics tracking support for uninstall reasons and extension versions
+* Add multi-brand theme presets for different extension categories
+* Add automatic language detection and multilingual uninstall page text
+* Add logo upload area and dynamic brand icon support
+* Add separate install, update, and uninstall page templates in one shared system
+
+- How to Use / Installation Guide:
+1. Unzip the Extension Uninstall Feedback Page offline kit on your computer.
+2. Open the project-source folder and edit script.js.
+3. Replace the developerContactLink value with your email, WhatsApp, Google Form, or support page link.
+4. Replace the whatsappChannelLink value with your real WhatsApp channel or community link.
+5. Replace the brandName and extensionName values with your own brand and extension name.
+6. Open index.html in a browser and test the page design, buttons, feedback form, and mobile responsiveness.
+7. Upload the project-source folder to Netlify as a static website.
+8. Copy the live Netlify URL after deployment.
+9. Open the chrome-extension-integration folder and edit background.js.
+10. Replace the placeholder UNINSTALL_PAGE_BASE_URL value with your real Netlify URL.
+11. Add or merge the background.js uninstall URL code into your Chrome extension.
+12. Make sure your manifest.json uses Manifest V3 and includes a background service worker.
+13. Load your extension in Chrome using chrome://extensions with Developer Mode enabled.
+14. Uninstall the extension and confirm the Netlify uninstall feedback page opens automatically.
+15. Check that the extension name and version appear correctly on the uninstall page through URL query parameters.
+16. Save the final project folder and ZIP backup so you can rebuild or modify the page later without needing internet access.

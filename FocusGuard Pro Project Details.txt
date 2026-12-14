@@ -1,0 +1,83 @@
+- Project ID:
+focusguard-pro
+
+- Project Name:
+FocusGuard Pro
+
+- Project Type:
+Desktop App
+
+-Project Category / Purpose:
+Productivity
+
+-Status:
+Working
+
+-Featured:
+Yes
+
+-Version:
+1.0.0
+
+-Last Updated Date:
+2026-06-26
+
+-Created Year:
+2026
+
+-Short Description:
+FocusGuard Pro is a professional Windows productivity app that blocks distracting websites and desktop applications to help users protect their focus.
+
+-Long Description:
+FocusGuard Pro is a Windows desktop productivity and distraction-blocking application designed to help users stay focused while working, studying, coding, or building projects. The app is planned with a professional C# .NET WPF interface, a local SQLite database, and a Windows background service for system-level blocking. It includes website domain blocking through the Windows hosts file, desktop application blocking, folder-based app blocking, schedules, Pomodoro focus sessions, breaks and allowances, ethical lock modes, device-away actions, local statistics, import/export tools, default blocklists, and a Free/Pro feature system. The project is designed to be privacy-focused, local-first, transparent, safe, and user-controlled, with emergency recovery and data ownership features included from the beginning.
+
+-Purpose of this Project:
+This project was built to solve the problem of digital distractions by giving users a professional Windows tool to block websites, apps, games, and other interruptions during focus time. It helps students, developers, freelancers, and professionals build better productivity habits while keeping their data local and under their own control.
+
+-Logo Asset Path:
+assets/icons/focusguard-pro-logo.png
+
+-Screenshot Previews:
+assets/screenshots/focusguard-pro-preview.png
+
+-Tags / Hashtags:
+productivity, focus, blocker, windows, pomodoro, desktop-app
+
+-Current Features:
+* Professional project plan and complete 18-step development roadmap created
+* C# .NET WPF desktop app architecture planned with MVVM, Windows Service, SQLite, and local storage
+* Website blocking engine planned using safe Windows hosts-file management with backup and DNS flush
+* Website rule types planned, including domains, exceptions, advanced URL placeholders, categories, and allowlist structure
+* Desktop application blocking planned by process name, executable path, folder, and window title
+* Advanced schedule engine planned for automatic website and app blocking
+* Focus Timer and Pomodoro mode planned with session recovery and timer-based blocking
+* Breaks and Allowances system planned with allowance, reward, random text, delay, and session-limited breaks
+* Ethical Locking / Anti-Bypass system planned with timer locks, delay locks, random text locks, password locks, and emergency recovery
+* Device Blocks planned for lock, sleep, hibernate, log off, restart, and shutdown with safety countdowns
+* Local statistics and privacy-focused data ownership system planned
+* Import, export, default blocklists, and backup system planned
+* Free / Pro feature system planned with safe feature gating and no data hostage behavior
+* Final testing, security review, documentation, and release preparation plan completed
+* Professional logo and text logo generated for FocusGuard Pro
+* Complete offline recreation ZIP package created with all 18 steps and backup files
+
+-Future Features:
+* Build the full FocusGuard Pro desktop application from the completed 18-step roadmap
+* Add future Advanced Web Blocking module for URL paths, YouTube channels, keywords, wildcard rules, and browser-level filtering
+* Add signed license activation or secure online activation system for production Pro licenses
+* Add Microsoft Store / MSIX packaging and professional installer support
+* Add browser companion extension for advanced website blocking and real-time browser activity control
+* Add cloud sync as an optional privacy-respecting feature if needed in the future
+* Add mobile companion dashboard or remote accountability mode
+* Add advanced analytics, productivity insights, and weekly focus reports
+
+-How to Use / Installation Guide:
+1. Download and unzip the FocusGuard Pro Complete Offline Recreation Package.
+2. Open the file named 00_START_HERE/README.md to understand the project structure, roadmap, safety rules, and build order.
+3. Give the local AI agent the file 03_BACKUP_AND_HANDOFF/LOCAL_AI_AGENT_HANDOFF_PROMPT.md or the available handoff prompt from the backup package.
+4. Start development from Step 01 inside the 01_ALL_STEPS_INDIVIDUAL_FILES folder.
+5. Complete each step one by one, from Step 01 to Step 18, without skipping testing or safety requirements.
+6. Use the combined master prompt file if the AI agent needs the full project context in one document.
+7. Build the app using C# .NET, WPF, MVVM, SQLite, and Windows Service architecture as described in the roadmap.
+8. Test every module carefully, especially hosts-file blocking, process blocking, locks, device actions, privacy controls, and emergency recovery.
+9. After Step 18 is complete, create the Release folder, documentation files, test report, and final installer-ready build.

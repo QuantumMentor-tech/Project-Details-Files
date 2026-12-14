@@ -1,0 +1,91 @@
+- Project ID:
+extension-update-whats-new-page
+
+- Project Name:
+Extension Update Whats New Page
+
+- Project Type:
+Website / Static Page / Extension Companion Page
+
+-Project Category / Purpose:
+Extension Updates
+
+-Status:
+Completed
+
+-Featured:
+Yes
+
+-Languages:
+HTML 45%, CSS 40%, JavaScript 15%
+
+-Version:
+1.0.0
+
+-Last Updated Date:
+2026-07-07
+
+-Created Year:
+2026
+
+-Short Description:
+A professional static “What’s New” update page for browser extensions that shows added features, removed features, admin links, and WhatsApp contact support.
+
+-Long Description:
+Extension Update Whats New Page is a reusable HTML, CSS, and JavaScript static webpage created as a companion page for browser extensions. It is designed to open automatically when an extension is installed or updated, allowing users to see the latest changes in a clean and professional way. The page includes an extension hero section, version display, update message, added features section, removed or changed features section, YouTube channel button, WhatsApp channel button, Chrome Web Store review button, future tools section, and a bottom admin profile card with logo, admin name, short message, and WhatsApp contact button. The project is built with a simple editable JavaScript configuration object so the same page can be reused for multiple current and future extensions without rebuilding the whole layout.
+
+-Purpose of this Project:
+This project was built to make browser extension updates look more professional, transparent, and user-friendly. It solves the problem of users not knowing what changed after an extension update by showing new features, removed features, support links, and admin contact options in one polished page.
+
+-Logo Asset Path:
+assets/icons/extension-update-whats-new-page.png
+
+-Screenshot Previews:
+assets/screenshots/extension-update-whats-new-page-preview.png
+
+-Tags / Hashtags:
+extension, update page, whats new, netlify, html css js, browser extension
+
+-Current Features:
+* Modern dark themed responsive “What’s New” update page
+* Extension name, logo, version number, update date, and update message section
+* “New Update Released” or “What’s New” badge in the hero section
+* Added features section with editable feature cards
+* Removed or changed features section with clear explanations
+* Admin YouTube channel button
+* Admin WhatsApp channel button
+* Chrome Web Store review button
+* Bottom admin profile card with logo, admin name, short message, and WhatsApp contact button
+* WhatsApp contact link support with pre-filled message
+* JavaScript configuration object for easy content editing
+* Query parameter support for install and update events
+* Version query support using URL parameters
+* Optional future tools coming soon section
+* Mobile responsive layout for desktop, laptop, tablet, and phone screens
+* Netlify-ready static deployment structure
+* Extension integration guide for opening the page after install or update
+* Full offline master ZIP backup with prompts, guides, source files, docs, and placeholder assets
+
+-Future Features:
+* Add multiple extension profiles from one shared configuration file
+* Add automatic version-based update history timeline
+* Add light and dark theme toggle
+* Add multilingual support for international users
+* Add analytics tracking for button clicks and page visits
+* Add reusable templates for install page, update page, and uninstall page
+* Add admin dashboard to update features without editing code
+* Add dynamic JSON file support for easier extension-specific content updates
+
+-How to Use / Installation Guide:
+1. Open the project folder that contains index.html, style.css, script.js, assets, README.md, and the extension integration guide.
+2. Edit the JavaScript configuration object inside script.js.
+3. Replace the placeholder extension name, version, update date, update message, added features, removed features, admin name, admin logo, YouTube link, WhatsApp channel link, Chrome Web Store link, and WhatsApp contact link.
+4. Replace the placeholder logo files inside the assets folder with the real extension logo and admin logo.
+5. Open index.html in a browser and test the full page layout.
+6. Check all buttons, links, feature cards, admin card, and responsive design on desktop and mobile screen sizes.
+7. Test URL query parameters such as ?type=install, ?type=update, and ?version=2.0.0.
+8. Upload the complete static project folder to Netlify.
+9. After deployment, copy the live Netlify URL.
+10. Add the Netlify page URL inside the browser extension background script or service worker using chrome.runtime.onInstalled.
+11. Configure the extension to open this page when the extension is installed, updated, or both.
+12. Test the extension install/update flow and confirm the page opens correctly with the proper update type and version number.

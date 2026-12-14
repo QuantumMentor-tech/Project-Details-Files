@@ -1,0 +1,99 @@
+# NodeForge Project Details
+
+- Project ID:
+nodeforge
+
+- Project Name:
+NodeForge
+
+- Project Type:
+Desktop App
+
+- Project Category / Purpose:
+Diagram Editor
+
+- Status:
+Updating
+
+- Featured:
+Yes
+
+- Languages:
+Electron Framework — 20%
+React — 25%
+TypeScript — 20%
+HTML5 — 10%
+CSS3 — 15%
+JavaScript (Runtime/Utilities) — 5%
+Node.js — 5%
+
+- Version:
+1.0.0
+
+- Last Updated Date:
+2026-07-07
+
+- Created Year:
+2026
+
+- Short Description:
+A modern offline desktop diagram editor for creating professional flowcharts, UML diagrams, architecture diagrams, mind maps, network diagrams, and technical documentation.
+
+- Long Description:
+NodeForge is a professional offline desktop application built with Electron, React, and TypeScript that enables users to create, edit, organize, and export high-quality diagrams without requiring an internet connection. The application provides an infinite workspace with drag-and-drop editing, intelligent snapping, connectors, layers, templates, autosave, recovery, multiple document tabs, customizable properties, and multiple export formats. Throughout development, the interface has been redesigned with a premium dark theme, consistent spacing, soft borders, polished micro-interactions, and a professional desktop workflow. The project is currently in the production preparation phase, focusing on quality assurance, packaging, installer creation, testing, documentation, and public release readiness.
+
+- Purpose of this Project:
+NodeForge was created to provide developers, students, engineers, educators, and businesses with a fast, professional, privacy-focused offline diagram editor that offers modern productivity tools without relying on cloud services or subscriptions.
+
+- Logo Asset Path:
+assets/icons/nodeforge-logo.png
+
+- Screenshot Previews:
+assets/screenshots/dashboard.png
+assets/screenshots/workspace.png
+assets/screenshots/settings.png
+
+- Tags / Hashtags:
+diagram, flowchart, uml, architecture, productivity, desktop
+
+- Current Features:
+* Professional Dashboard with project templates and quick-start options.
+* Infinite canvas with zoom, pan, grid, snapping, and alignment guides.
+* Shape library supporting multiple diagram categories.
+* Drag-and-drop editing with resize, rotate, duplicate, and delete operations.
+* Smart connector system with anchor points.
+* Multi-document tab management.
+* Layers management system.
+* Advanced Properties Panel for editing objects.
+* Autosave and crash recovery.
+* Local project management and recent files.
+* Export to PNG, SVG, PDF, and native project format.
+* Keyboard shortcuts and productivity workflows.
+* Premium dark theme with polished UI and responsive layout.
+* Offline-first architecture with no cloud dependency.
+* Production-ready design system and refined desktop experience.
+
+- Future Features:
+* SVG and custom asset import library.
+* Automatic diagram layout engine.
+* Reusable components and symbol libraries.
+* Advanced connector routing.
+* Presentation mode.
+* AI-assisted diagram generation.
+* Version history and project snapshots.
+* Plugin marketplace and SDK.
+* Optional cloud synchronization and collaboration.
+* Cross-platform support for macOS and Linux.
+
+- How to Use / Installation Guide:
+1. Download the latest NodeForge installer or portable release.
+2. Run the installer and complete the installation wizard.
+3. Launch NodeForge from the Desktop or Start Menu.
+4. Create a new blank diagram or select a template from the dashboard.
+5. Drag shapes from the Shape Library onto the workspace.
+6. Connect shapes using the connector tools and edit properties from the Properties Panel.
+7. Organize diagrams with layers, tabs, snapping, and alignment tools.
+8. Save the project locally using the native NodeForge format.
+9. Export completed diagrams as PNG, SVG, or PDF.
+10. Configure themes and preferences from the Settings page.
+11. Use autosave and recovery features to restore work if the application closes unexpectedly.

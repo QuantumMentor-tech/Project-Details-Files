@@ -1,0 +1,132 @@
+# DataForge Scraper Project Details
+
+- Project ID:
+
+dataforge-scraper
+
+- Project Name:
+
+DataForge Scraper
+
+- Project Type:
+
+Chrome Extension
+
+- Project Category / Purpose:
+
+Web Scraping
+
+- Status:
+
+Working
+
+- Featured:
+
+Yes
+
+- Languages:
+
+- JavaScript (ES6+) — 50%
+- HTML5 — 18%
+- CSS3 — 15%
+- JSON (Manifest V3 & Configuration) — 7%
+- Chrome Extension APIs (MV3) — 5%
+- Markdown / Documentation — 5%
+
+- Version:
+
+2.0.0
+
+- Last Updated Date:
+
+2026-07-07
+
+- Created Year:
+
+2026
+
+- Short Description:
+
+A professional Manifest V3 browser extension that intelligently extracts tables and structured data from websites with advanced crawling, cleanup, export, and recovery capabilities.
+
+- Long Description:
+
+DataForge Scraper is a professional Chrome Extension built on Manifest V3 that enables users to extract structured data from websites without writing code. It automatically detects tables and repeating data structures, supports pagination and infinite scrolling, allows manual element selection, provides smart selector recovery, and includes a modern spreadsheet preview for reviewing extracted information. The extension contains powerful cleanup tools, duplicate removal, smart column detection, session recovery, scraping history, export presets, crawl presets, privacy-first local storage, professional settings, Chrome Web Store readiness, and enterprise-quality architecture. The project has been redesigned from the original Instant Data Scraper into a premium productivity tool with a modern UI/UX and a complete development roadmap.
+
+- Purpose of this Project:
+
+This project was built to eliminate manual copy-and-paste data collection by providing a fast, reliable, and privacy-focused web scraping solution. It allows users to extract, clean, organize, and export structured website data efficiently while keeping processing local to the browser.
+
+- Logo Asset Path:
+
+assets/icons/dataforge-logo.png
+
+- Screenshot Previews:
+
+assets/screenshots/dataforge-dashboard.png
+
+- Tags / Hashtags:
+
+web-scraping, chrome-extension, automation, productivity, data-extraction, mv3
+
+- Current Features:
+
+* Automatic table and list detection
+* Manual table selection and "Try Another Table"
+* Smart detection confidence scoring
+* Locate Next Button for pagination
+* Infinite scroll crawling
+* Multi-page crawling
+* Smart selector recovery
+* Layout change detection
+* Auto-stop rules
+* Crawl speed presets
+* Session recovery
+* Scraping history
+* Column Manager
+* Smart field detection
+* Duplicate removal
+* Empty row and empty column removal
+* Search, filtering, and sorting
+* Undo cleanup
+* Spreadsheet preview
+* CSV export
+* XLSX export
+* JSON export
+* TSV export
+* Copy to Clipboard
+* Export presets
+* Custom export filenames
+* Domain-based preset detection
+* Preset Manager
+* Favorite presets
+* Import and export presets
+* Professional Settings Center
+* Dark Mode
+* Light Mode
+* Privacy controls
+* Local-only storage
+* Performance optimization
+* Diagnostics panel
+* Chrome Web Store release preparation
+
+- Future Features:
+
+* AI-powered field recognition and data enrichment
+* Scheduled and automated scraping jobs
+* Cloud synchronization across devices
+* Desktop companion application
+* Team collaboration workspace
+* Enterprise edition
+* REST API integration
+* Community preset marketplace
+* OCR support for image-based tables
+* White-label edition
+* Mobile companion application
+* AI-assisted selector generation and repair
+
+- How to Use / Installation Guide:
+
+1. Open Google Chrome (or another Chromium-based browser), visit **chrome://extensions**, enable **Developer Mode**, and click **Load unpacked** to load the DataForge Scraper project folder, or install it from the Chrome Web Store when released.
+2. Open a supported webpage, click the DataForge Scraper extension icon, detect a table or manually select one, configure crawling options (pagination or infinite scroll), preview and clean the extracted data, then export it in the desired format.
+3. Save presets for frequently used websites, configure privacy and export preferences in Settings, review completed jobs through Scraping History, and use Session Recovery to continue interrupted scraping tasks.

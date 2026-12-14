@@ -1,0 +1,95 @@
+QUANTUM MENTOR-LAB — PROJECT DETAILS ENTRY TEMPLATE
+========================================================================
+INSTRUCTIONS:
+1. Copy the template block below for each project you want to add or update.
+2. Fill in the fields after the colons. Do not change the field names.
+3. Save this file (or separate files) in this folder and tell me.
+========================================================================
+- Project ID:
+mailproof-studio
+
+- Project Name:
+MailProof Studio
+
+- Project Type:
+Website / Static Browser App / Email Analysis Tool
+
+-Project Category / Purpose:
+Email Marketing
+
+-Status:
+Completed
+
+-Featured:
+Yes
+
+-Languages:
+HTML: 20%
+CSS: 30%
+JavaScript: 50%
+
+-Version:
+1.0.0
+
+-Last Updated Date:
+2026-07-11
+
+-Created Year:
+2026
+
+-Short Description:
+A local-first email campaign review workspace that analyzes campaign quality, detects structural deliverability risks, builds follow-ups, previews messages, and exports or backs up campaign data.
+
+-Long Description:
+MailProof Studio is a complete static browser application built with HTML, CSS, and vanilla JavaScript for reviewing email campaigns before they are sent. It includes campaign management, a seven-category Campaign Readiness scoring system, a Subject Line Lab, structural spam and deliverability-risk detection, safer-alternative guidance, built-in and custom email templates, follow-up sequence planning, desktop and mobile inbox previews, full-email and plain-text previews, CTA inspection, copy/TXT/CSV exports, versioned JSON backup and restore, privacy controls, custom personalization tokens, configurable risk dictionaries, and protected data-reset tools. The application works locally in the browser, stores data in localStorage, requires no backend or API key, and is designed for responsive, accessible, offline-first static deployment.
+
+-Purpose of this Project:
+This project was built to help email marketers review and improve campaign content before sending it. It combines campaign organization, quality scoring, structural risk checks, message previews, templates, follow-up planning, exports, backups, and privacy-focused local data management in one workspace.
+
+-Logo Asset Path:
+assets/logo.svg
+
+-Screenshot Previews:
+
+
+-Tags / Hashtags:
+email-marketing, campaign-analysis, deliverability, templates, follow-up, local-first
+
+-Current Features:
+* Dashboard with campaign statistics, readiness summaries, recent campaigns, quick actions, and score legend
+* Campaign creation, editing, deletion, localStorage persistence, dirty-state protection, and cross-tab synchronization
+* Seven-category Campaign Readiness scoring for Subject, Personalization, Readability, CTA, Deliverability, Trust, and Mobile quality
+* Subject Line Lab with deterministic scoring, saved Subject Variants, search, sorting, reanalysis, and comparison
+* Spam and Deliverability Checker with risk-word, link, capitalization, emoji, and punctuation detectors
+* Structural Risk Index with configurable sensitivity, risk explanations, safer alternatives, and copy actions
+* Twelve protected built-in email templates plus custom template creation, editing, copying, filtering, and deletion
+* Follow-Up Builder with multi-step sequences, relative delay days, cumulative timing, templates, tokens, and saved campaign integration
+* Desktop and mobile inbox-style previews, full-email preview, plain-text preview, CTA preview, source freshness, and stale-state protection
+* Copy, TXT, and CSV Export Center with safe filenames, explicit data columns, Unicode support, and spreadsheet formula-injection protection
+* Versioned JSON backup, local import validation, restore preview, replace-all restoration, write verification, and automatic rollback
+* Settings workspace with theme, sensitivity, privacy controls, custom personalization tokens, and custom risk dictionaries
+* Session cleanup, granular data resets, complete data reset, safety backups, typed confirmations, and unrelated-storage protection
+* Responsive dark and light themes, keyboard navigation, screen-reader structure, reduced-motion support, forced-colors support, and high-zoom compatibility
+* Static-host deployment support for local servers, GitHub Pages, Netlify, Cloudflare Pages, cPanel, and other static hosting platforms
+
+-Future Features:
+* Optional installable Progressive Web App mode with reviewed offline caching and update controls
+* Optional AI-assisted subject-line and campaign-rewrite suggestions using user-provided API keys
+* Multilingual interface and localized email-analysis guidance
+* Optional HTML email rendering and safe visual template preview
+* Optional encrypted backup files protected by a user-defined password
+* Optional import and export support for XLSX campaign-management workbooks
+
+-How to Use / Installation Guide:
+1. Download or extract the MailProof Studio project or release ZIP into a folder on your computer.
+2. Start a local static server from the project folder using a command such as “python -m http.server 8000”, or use VS Code Live Server.
+3. Open “http://localhost:8000/” in a supported browser such as Google Chrome, Microsoft Edge, or Mozilla Firefox.
+4. Open the Dashboard and create a new campaign or select an existing campaign.
+5. Enter the campaign Subject, Preview Text, Email Body, CTA, sender information, personalization tokens, and opt-out wording in Campaign Analyzer.
+6. Run individual category checks or the complete Campaign Readiness analysis to review the campaign’s 100-point score, findings, strengths, and suggestions.
+7. Use Subject Line Lab and the Spam and Deliverability Checker for deeper Subject and structural-risk analysis.
+8. Apply a built-in or custom template, build a saved follow-up sequence, and review the campaign in desktop, mobile, full-email, plain-text, and CTA previews.
+9. Use Export Center to copy campaign content or download TXT and CSV files. Use JSON Backup to create a full local recovery file.
+10. Open Settings to manage theme, sensitivity, privacy options, custom tokens, custom risk records, session cleanup, and protected data-reset actions.
+11. For online deployment, upload the runtime files and assets to a static hosting provider. No backend, database, API key, build command, or environment variable is required.
+12. Create a JSON backup before clearing browser site data, switching browser profiles, changing deployment domains, or performing a complete reset.

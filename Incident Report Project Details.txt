@@ -1,0 +1,103 @@
+QUANTUM MENTOR-LAB — PROJECT DETAILS ENTRY TEMPLATE
+========================================================================
+- Project ID:
+incident-report
+
+- Project Name:
+Incident Report
+
+- Project Type:
+Desktop App
+
+-Project Category / Purpose:
+Incident Management
+
+-Status:
+Working
+
+-Featured:
+No
+
+-Languages:
+C# (Primary; exact language percentage not verified from the chat)
+XAML (Desktop UI, if used by the selected C# desktop framework)
+SQL (Database layer, if used by the selected database architecture)
+
+-Version:
+ 
+
+-Last Updated Date:
+2026-09-11
+
+-Created Year:
+2026
+
+-Short Description:
+A professional C# Windows desktop application for recording, tracking, managing, reviewing, and reporting operational incidents and shift activity.
+
+-Long Description:
+Incident Report is a C# Windows Desktop Application designed to replace manual incident-recording workflows with a centralized operational system. The application is intended to let authorized users create and manage incidents, automatically generate unique Incident IDs, track incident, report, and resolution times, calculate durations, manage incident status and severity, search and filter records, review historical incidents, monitor operational KPIs and analytics, generate reports, export data to Excel, CSV and PDF, print reports, manage categories, stations, severity, status and shifts, administer users and roles, and maintain a secure audit trail of important system and data changes. The project is structured around a 30-step development roadmap covering desktop architecture, database persistence, authentication, authorization, incident workflows, reporting, exports, administration, auditing, validation, security hardening, performance, accessibility, complete QA, and production readiness.
+
+-Purpose of this Project:
+The project was created to provide a structured desktop-based incident management and shift-tracking solution instead of relying on manual Excel records. It is designed to make operational incident recording faster, more consistent, searchable, historically traceable, reportable, and accountable.
+
+-Logo Asset Path:
+ 
+
+-Screenshot Previews:
+ 
+
+-Tags / Hashtags:
+incident-management, shift-tracking, operations, reporting, dashboard, audit
+
+-Current Features:
+* C# Windows desktop application architecture and 30-step development roadmap
+* Authentication and role-based access model for Admin, Operator, and Viewer
+* Incident creation, editing, lifecycle management, and historical record handling
+* Automatic Incident ID format: INC-YYYYMMDD-NNN
+* Incident timing and automatic duration tracking
+* Configurable Categories, Stations, Severity, Status, and Shifts
+* Incident Log with search, filtering, sorting, and pagination requirements
+* Incident Details and operational Incident Timeline
+* Dashboard KPI requirements including Total Incidents, Open Issues, Critical Events, and Average Resolution Time
+* Dashboard analytics for category, severity, station, resolution performance, hourly distribution, and trends
+* Historical incident/date-range management
+* Operational Reports with professional report previews
+* Excel, CSV, PDF, and printable report/export workflows
+* Settings and Administration Center
+* User and role management
+* Audit Trail and Change History architecture
+* Layered validation, centralized error handling, and recovery UX
+* Security hardening and local data protection requirements
+* Performance, accessibility, DPI/scaling, and responsive desktop optimization requirements
+* Final QA, regression testing, release validation, and production-readiness workflow
+
+-Future Features:
+* Multiple departments and/or operational locations
+* More advanced assignment and responsibility workflows
+* Incident comments and collaboration
+* File/image attachments
+* Root Cause Analysis
+* Corrective Action tracking
+* Notifications and escalation workflows
+* SLA monitoring and acknowledgement workflows
+* Email-based reporting or notifications
+* Advanced analytics and additional operational intelligence
+* Additional shift/deployment configurations
+* Mobile or other platform versions if separately approved
+* Cloud synchronization or remote administration if separately approved
+
+-How to Use / Installation Guide:
+1. Obtain the complete offline rebuild package: Incident_Report_MASTER_Offline_Rebuild_Package_AtoZ.zip.
+2. Extract the ZIP package to a local development folder.
+3. Open the extracted project/rebuild documentation and read the master rebuild guide first.
+4. Review the project quick reference and master AI coding-agent rules before making changes.
+5. Follow the numbered roadmap sequentially from Step 01 through Step 30.
+6. For each step, give the corresponding detailed prompt to the local AI coding agent and require it to follow the audit, preservation, security, testing, acceptance, Git safety, and strict stop-boundary rules.
+7. Do not skip architecture, database, authentication, authorization, validation, security, testing, or regression steps.
+8. Keep the project as a C# Windows Desktop Application throughout the entire rebuild.
+9. After Step 30, use the final QA, regression, security, release, and production-readiness documentation to determine whether the application is ready for deployment.
+10. Keep the offline master ZIP as the long-term rebuild backup so the project can be recreated without returning to this chat.
+11. The master package contains the numbered roadmap, continuity information, agent rules, previous backup packages, and available project-support files.
+12. For a future rebuild, start with the package's master read-first/continuity guide and then execute Step 01 onward in order.
+========================================================================

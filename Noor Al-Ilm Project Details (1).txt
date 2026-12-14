@@ -1,0 +1,97 @@
+QUANTUM MENTOR-LAB — PROJECT DETAILS ENTRY TEMPLATE
+========================================================================
+INSTRUCTIONS:
+1. Copy the template block below for each project you want to add or update.
+2. Fill in the fields after the colons. Do not change the field names.
+3. Save this file (or separate files) in this folder and tell me.
+========================================================================
+- Project ID:
+noor-al-ilm
+
+- Project Name:
+Noor Al-Ilm
+
+- Project Type:
+Mobile App / AI Tool / Islamic Knowledge Platform
+
+-Project Category / Purpose:
+Islamic Education
+
+-Status:
+Working
+
+-Featured:
+Yes
+
+-Languages:
+Dart 35%, TypeScript 35%, SQL 15%, Python 10%, HTML/CSS 5%
+
+-Version:
+0.1.0
+
+-Last Updated Date:
+2026-07-13
+
+-Created Year:
+2026
+
+-Short Description:
+A multilingual Islamic knowledge mobile platform combining Qur’an, Hadith, Tafsir, Duas, Seerah, prayer tools, offline learning, community contributions, and a citation-first source-grounded AI research assistant.
+
+-Long Description:
+Noor Al-Ilm is a private-first and public-ready Islamic knowledge, study, and research platform designed for Android and iOS using Flutter and Dart, with Riverpod, GoRouter, Drift/SQLite, a NestJS and TypeScript API, Supabase PostgreSQL and Auth, a Next.js administration console, Cloudflare media delivery, and a future Python/FastAPI AI layer. The platform is planned through a complete 23-phase, 69-step professional development roadmap. It brings together verified Qur’an text, translations, Tafsir, Hadith, grading authorities, Sharh, Duas, Azkar, Names of Allah, Islamic terminology, Seerah, Islamic history, books, prayer times, Adhan, Qibla, Tasbeeh, Hijri calendar, bookmarks, highlights, notes, reading progress, offline content packs, public profiles, shared notes, collections, moderated community contributions, and source-grounded AI research tools. The architecture keeps canonical Islamic content, scholarly commentary, translations, community content, personal notes, and AI-generated research strictly separated, versioned, cited, reviewed, and auditable. It supports English and Urdu interfaces, Arabic religious text, full RTL/LTR behavior, accessibility, dark mode, scalable public access, moderation, privacy controls, data export, account deletion, backups, rollback, and store-ready release operations.
+
+-Purpose of this Project:
+This project was built to provide one trustworthy, organized, multilingual Islamic learning environment instead of forcing users to switch between many disconnected Qur’an, Hadith, book, prayer, note-taking, and research applications. It solves the problems of unsourced religious information, fragmented study tools, weak offline access, unclear content authority, and unsafe AI-generated religious answers by enforcing source verification, citations, review workflows, privacy, and clear separation between official, community, personal, and AI-generated content.
+
+-Logo Asset Path:
+
+
+-Screenshot Previews:
+
+
+-Tags / Hashtags:
+islamic, quran, hadith, education, flutter, ai
+
+-Current Features:
+* Complete 23-phase, 69-step professional product, engineering, security, governance, testing, deployment, public-launch, community, and AI implementation roadmap
+* Locked technology architecture using Flutter, Dart, Riverpod, GoRouter, Drift, SQLite, NestJS, TypeScript, Supabase PostgreSQL/Auth, Next.js, Cloudflare R2/Stream, Python, and FastAPI
+* Detailed Islamic-content governance covering source approval, licensing, review, publication, correction, withdrawal, versioning, audit history, and religious-safety boundaries
+* Complete UI/UX design system for phone and tablet, English and Urdu interfaces, Arabic religious text, RTL/LTR layouts, accessibility, dark mode, large text, and responsive behavior
+* Planned Qur’an experience with Surah, Juz, Hizb, Rub, Sajdah and page navigation, 15-line and 16-line Mushaf layouts, word-by-word study, translations, Tafsir, recitation, repeat controls, bookmarks, highlights, private notes, progress, and offline packs
+* Planned Hadith and Sharh experience with collections, books, chapters, multiple numbering systems, translations, grading authorities, narrator metadata, variant relationships, commentaries, bookmarks, notes, progress, and verified offline packs
+* Planned Duas, Azkar, Names of Allah, Islamic terminology, Seerah, history, people, places, books, PDF reading, OCR, citations, and educational subject libraries
+* Planned prayer tools including configurable calculation methods, Adhan, Qibla, Tasbeeh, Hijri calendar, location privacy, reminders, quiet hours, timezone handling, and offline continuity
+* Secure authentication, invitation, public-registration, profile, consent, MFA, session, device, role, permission, Owner Administrator, audit, export, deletion, and recovery architecture
+* Complete administration console planning for users, roles, sources, Islamic content, media, offline packs, notifications, configuration, review, publication, correction, moderation, and operations
+* Public-ready account platform with private-by-default profiles, username protection, avatar review, blocking, reporting, risk controls, appeals, moderation queues, abuse prevention, and scalable onboarding
+* Moderated community architecture for shared notes, public collections, contribution submissions, discussions, comments, edit history, reports, qualified Islamic review, rights review, appeals, and emergency read-only controls
+* Store-ready Android and iOS release planning covering signing, permissions, privacy disclosures, account deletion, legal pages, reviewer access, staged rollout, monitoring, incident response, backup, and rollback
+* Citation-first source-grounded AI architecture with consent, provider abstraction, model and prompt registries, multilingual retrieval, citation verification, grounding checks, abstention, cost controls, red teaming, and kill switches
+* Advanced private AI research workspace planning with source bundles, citation collections, comparison matrices, topic outlines, study questions, glossaries, timelines, research drafts, export, deletion, and controlled public-beta rollout
+
+-Future Features:
+* Implement all 69 roadmap steps in the production codebase and complete development, staging, security, privacy, accessibility, and release validation
+* Import and review licensed Qur’an, translation, Tafsir, Hadith, Sharh, Dua, Azkar, Seerah, history, book, terminology, prayer-method, and Hijri datasets
+* Build and publish the Flutter Android and iOS applications with verified offline content packs, media playback, search indexes, synchronization, notifications, and account controls
+* Deploy the NestJS API, Supabase database and authentication, Next.js administration console, worker services, storage, monitoring, backups, and disaster-recovery systems
+* Launch controlled public registration, public profiles, blocking, reporting, moderation, appeals, and privacy-first account management
+* Launch allowlisted shared notes, collections, contribution submissions, discussions, comments, community search, and qualified Islamic-content review
+* Build the source-grounded FastAPI AI service with approved-content retrieval, multilingual RAG, claim-level citations, sacred-text integrity checks, abstention, evaluation, and red teaming
+* Release private AI research workspaces and carefully controlled public AI capabilities after governance, privacy, security, Islamic-content, cost, and accessibility gates pass
+* Add approved logos, app icons, store artwork, UI screenshots, onboarding illustrations, and public product documentation
+* Continue future improvements only through new reviewed capability, privacy, security, religious-governance, testing, and rollout processes
+
+-How to Use / Installation Guide:
+1. Create or open the Noor Al-Ilm project repository and organize the mobile app, NestJS API, Next.js administration console, Python/FastAPI AI service, database migrations, infrastructure, and documentation as separate controlled workspaces.
+2. Install the required development tools: Flutter and Dart SDK, Android Studio, Xcode for iOS builds, Node.js and a supported package manager, PostgreSQL or Supabase tooling, Python, and Docker where the project architecture requires it.
+3. Configure separate development, staging, and production environment files. Add only environment-specific public configuration locally, and store API keys, database credentials, signing secrets, provider credentials, and service-role secrets in an approved secret-management system.
+4. Configure Supabase PostgreSQL and Auth, run the approved additive database migrations, apply Row Level Security policies, create storage buckets, and verify that Owner, staff, private-member, public-user, moderation, community, and AI permissions remain separated.
+5. Install mobile dependencies, generate required Dart code, and run the Flutter application in the development environment. Verify English LTR, Urdu RTL, Arabic religious text, dark mode, large text, phone, tablet, secure storage, Drift database, and API connectivity.
+6. Install and run the NestJS API, Next.js administration console, background workers, and Cloudflare storage or streaming integrations. Verify health, readiness, authentication, authorization, audit, rate limiting, logging redaction, backups, and rollback behavior.
+7. Follow the project’s 23-phase, 69-step implementation roadmap in exact order. Do not skip prerequisite, migration, content-governance, security, privacy, accessibility, testing, release-gate, or stop-boundary instructions.
+8. Import only approved and licensed Islamic sources. Validate stable IDs, editions, versions, exact Qur’an and Hadith text, translations, authorities, citations, rights, checksums, search indexes, offline manifests, and review approvals before publication.
+9. Use the administration console to review and publish content, manage users and permissions, approve media and offline packs, handle reports and appeals, operate moderation queues, and monitor security, privacy, content-integrity, and system health.
+10. Keep public registration, community features, and AI capabilities disabled or allowlisted until their required release gates, qualified Islamic-content reviews, privacy reviews, security tests, accessibility tests, store requirements, and operational approvals have passed.
+11. Build signed Android App Bundles and iOS archives only from an approved release candidate. Verify package identity, signing, permissions, entitlements, privacy disclosures, legal pages, reviewer access, store metadata, monitoring, and emergency rollback controls.
+12. After deployment, use progressive rollout stages, feature flags, quotas, capacity limits, dashboards, alerts, incident runbooks, backups, and kill switches. Immediately pause affected features if content integrity, privacy, security, moderation, citation, AI grounding, or reliability requirements fail.

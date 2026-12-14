@@ -1,0 +1,89 @@
+QUANTUM MENTOR-LAB — PROJECT DETAILS ENTRY
+========================================================================
+
+- Project ID:
+anivault-custom-website
+
+- Project Name:
+AniVault Custom Website
+
+- Project Type:
+Website / Custom Web App
+
+-Project Category / Purpose:
+Anime Platform
+
+-Status:
+Working
+
+-Featured:
+Yes
+
+-Languages:
+TypeScript / TSX: 55%
+Tailwind CSS / CSS: 25%
+Prisma Schema: 10%
+SQL / MySQL: 5%
+JSON / Markdown / Environment Config: 5%
+
+-Version:
+1.0.0
+
+-Last Updated Date:
+2026-07-08
+
+-Created Year:
+2026
+
+-Short Description:
+A custom-built anime and donghua website using Next.js, TypeScript, Tailwind CSS, Prisma, and MySQL/XAMPP with user features and a full admin CMS roadmap.
+
+-Long Description:
+AniVault Custom Website is a fully custom-coded anime and donghua platform planned as a modern content discovery, browsing, and watch-style website. The project is designed with Next.js, React, TypeScript, Tailwind CSS, Prisma ORM, and MySQL through XAMPP for local development. It includes public pages for anime, donghua, series details, watch pages, search, filters, genres, A-Z list, schedule, legal pages, and SEO-ready routes. The user-side system includes login/register foundation, profile, bookmarks, watch history, continue watching, comments, and reports. The admin side includes a complete CMS dashboard for managing series, genres, episodes, episode sources, comments, reports, users, SEO metadata, legal/static pages, and site settings. The project was originally planned with PostgreSQL, but the final database decision was changed to MySQL/XAMPP, so all future development must use Prisma provider mysql and not PostgreSQL.
+
+-Purpose of this Project:
+The purpose of AniVault Custom Website is to build a custom anime/donghua content platform without depending on WordPress themes or plugins. It solves the need for a scalable custom website where public visitors can browse content and admins can manage series, episodes, sources, SEO, legal pages, users, comments, and reports from one dashboard.
+
+-Logo Asset Path:
+assets/icons/anivault-logo.png
+
+-Screenshot Previews:
+assets/screenshots/anivault-custom-website-preview.png
+
+-Tags / Hashtags:
+anime, donghua, nextjs, mysql, prisma, admin-cms
+
+-Current Features:
+* Complete 8-phase and 28-step professional development roadmap for building the AniVault custom website from scratch
+* Final stack selected: Next.js, React, TypeScript, Tailwind CSS, Prisma ORM, and MySQL/XAMPP local database
+* MySQL/XAMPP setup documented with DATABASE_URL="mysql://root:@127.0.0.1:3306/anivault"
+* Public website plan with homepage, anime page, donghua page, series detail pages, watch pages, search, filters, genres, A-Z list, schedule, and legal pages
+* User feature plan with authentication, profile page, bookmarks/favorites, watch history, continue watching, comments, and reports
+* Admin CMS plan with dashboard, sidebar, topbar, stats cards, series management, genre management, episode management, episode source manager, comments moderation, reports, users, SEO, legal pages, and settings
+* SEO and launch plan including metadata, canonical URLs, sitemap, robots.txt, Open Graph support, breadcrumbs, internal linking, deployment, backups, monitoring, rollback, and post-launch checklist
+* Offline master ZIP vault created with project context, roadmap, MySQL guides, phase prompts, future-agent instructions, deployment notes, and backup documentation
+
+-Future Features:
+* Media library for managing legal posters, banners, thumbnails, logos, and approved visual assets
+* Advanced analytics dashboard for traffic, popular series, watch activity, search terms, and admin insights
+* Notification system for new episodes, schedule updates, comment replies, admin alerts, and user activity
+* Bulk import/export system for series, episodes, genres, source links, SEO records, and legal pages
+* Advanced recommendation engine based on genres, watch history, bookmarks, trending content, and related series
+* PWA/mobile app version with installable app support and mobile-first viewing experience
+* Audit log system to track admin actions, content changes, moderation decisions, user changes, and security events
+* Advanced anti-spam and rate-limit system for comments, reports, login attempts, and suspicious activity
+
+-How to Use / Installation Guide:
+1. Download or open the AniVault project folder in VS Code or your preferred code editor.
+2. Install project dependencies by running npm install in the project terminal.
+3. Open XAMPP Control Panel and start MySQL.
+4. Open phpMyAdmin at http://localhost/phpmyadmin and create a database named anivault.
+5. Open the project .env file and add this MySQL connection string: DATABASE_URL="mysql://root:@127.0.0.1:3306/anivault".
+6. Make sure prisma/schema.prisma uses provider = "mysql" and not provider = "postgresql".
+7. Run npx prisma generate to generate the Prisma client.
+8. Run npx prisma migrate dev --name init to create the database tables in MySQL.
+9. Run npx prisma db seed if a seed file exists and safe demo data is available.
+10. Run npm run dev to start the local development server.
+11. Open http://localhost:3000 in the browser to preview the website.
+12. Use the admin login after seeding or creating an admin account to manage series, genres, episodes, sources, comments, reports, SEO, legal pages, and settings.
+13. Important note for future agents: earlier prompts may mention PostgreSQL, but AniVault Custom Website now uses MySQL through XAMPP locally and Prisma provider mysql. Do not mix PostgreSQL setup with this project.

@@ -1,0 +1,97 @@
+QUANTUM MENTOR-LAB — PROJECT DETAILS ENTRY TEMPLATE
+========================================================================
+INSTRUCTIONS:
+1. Copy the template block below for each project you want to add or update.
+2. Fill in the fields after the colons. Do not change the field names.
+3. Save this file (or separate files) in this folder and tell me.
+========================================================================
+- Project ID:
+forgemind-studio
+
+- Project Name:
+ForgeMind Studio
+
+- Project Type:
+AI Tool / Developer CLI App
+
+-Project Category / Purpose:
+AI Tool
+
+-Status:
+Completed
+
+-Featured:
+Yes
+
+-Languages:
+Python 75%, Markdown 12%, JSON 8%, TOML 3%, Shell/CLI Commands 2%
+
+-Version:
+0.1.0
+
+-Last Updated Date:
+2026-07-09
+
+-Created Year:
+2026
+
+-Short Description:
+ForgeMind Studio is a fully offline local Small Language Model toolkit for preparing data, training a tiny Transformer model, running local inference, and checking project health.
+
+-Long Description:
+ForgeMind Studio is an offline Python and PyTorch-based Small Language Model development toolkit built around the internal engine name NanoText-Core. The project guides a user through a complete local model workflow: raw text cleaning, custom BPE tokenizer training, binary shard generation, memory-mapped dataset loading, scratch decoder-only Transformer model creation, training, validation, checkpoint saving, checkpoint resume, local inference, greedy and sampled text generation, streaming output, and interactive prompt mode. It also includes a professional diagnostics system with a dashboard, deep health checks, safe repair suggestions, diagnostics export, testing foundation, CLI safety, release preparation documentation, final release readiness checks, and offline archive planning. The complete 28-step roadmap and offline rebuild vault were prepared so the project can be recreated from scratch by a local AI coding agent without needing the original chat.
+
+-Purpose of this Project:
+This project was built to help users create, train, test, diagnose, and run a small local AI language model completely offline. It solves the problem of depending on cloud AI APIs by giving a structured local workflow for dataset preparation, model training, inference, diagnostics, testing, and future release preparation.
+
+-Logo Asset Path:
+assets/icons/forgemind-studio-logo.png
+
+-Screenshot Previews:
+assets/screenshots/default-placeholder.png
+
+-Tags / Hashtags:
+ai, slm, pytorch, offline-ai, tokenizer, diagnostics
+
+-Current Features:
+* Complete 28-step offline rebuild roadmap from project foundation to final release prep
+* Python/PyTorch local SLM architecture using a scratch decoder-only Transformer model
+* Custom BPE tokenizer workflow with tokenizer training, tokenizer loading, encoding, and decoding helpers
+* Text data cleaning pipeline with processed corpus generation and cleaning reports
+* Binary train/validation shard creation with metadata and NumPy memmap batch loading
+* Training system with gradient accumulation, learning rate scheduling, validation loss, checkpoint saving, best checkpoint tracking, optional safetensors export, and resume training
+* Local inference setup with checkpoint loading, prompt encoding, context cropping, logits check, greedy generation, sampling controls, streaming output, typewriter delay, and interactive prompt mode
+* Unified diagnostics dashboard with folder, config, data, model, training, checkpoint, log, inference, and command status views
+* Deep health checks for configs, tokenizer, shards, checkpoint payloads, logs, and inference readiness
+* Safe repair suggestions with risk levels, recommended commands, manual steps, prerequisites, and safety notes
+* Local diagnostics export system for JSON and Markdown reports
+* Pytest testing foundation with import tests, config tests, model smoke tests, diagnostics tests, CLI smoke tests, and test runner command
+* CLI safety system with invalid mode handling, command conflict validation, helper flag dependency checks, non-interactive guard, clean recovery hints, and debug traceback support
+* Release preparation documentation, command map, packaging guide, offline usage guide, safety/privacy guide, changelog, final release check, archive plan, and distribution manifest
+* Ultimate offline rebuild vault ZIP containing all project steps, guides, restore prompts, machine-readable state, roadmap index, and available assets
+
+-Future Features:
+* Approved archive creation phase that safely creates a final offline ZIP only after user permission
+* Approved installer or package build phase for Windows/macOS/Linux distribution
+* Optional GUI or local web dashboard for easier project control and diagnostics
+* Optional VRAM estimator and benchmark suite for model/training planning
+* Optional automatic repair execution with explicit confirmation and backup creation
+* Optional demo checkpoint trained only on safe public/sample data
+
+-How to Use / Installation Guide:
+1. Download and unzip the ForgeMind Studio Ultimate Offline Rebuild Vault.
+2. Open `00_START_HERE/START_HERE.md` and read the restore/rebuild instructions.
+3. Give `09_AGENT_HANDOFF/LOCAL_AI_AGENT_MASTER_PROMPT.md` to your local AI coding agent.
+4. Give the agent the step files from `03_ALL_STEPS_SEPARATE_FILES/` one by one, starting from Step 01 and ending at Step 28.
+5. If your local agent can handle a large file, give it `04_ALL_STEPS_COMBINED/ALL_28_STEPS_COMBINED.md` instead.
+6. After implementation, install dependencies with `pip install -r requirements.txt`.
+7. Run `python main.py --status` to confirm the CLI starts.
+8. Run `python main.py --mode prepare-data` after placing raw `.txt` training files inside `data/input/`.
+9. Run `python main.py --check-full-model` to verify the Transformer model.
+10. Run `python main.py --check-training-setup` before real training.
+11. Run `python main.py --mode train --train-iters 2` for a short training smoke run.
+12. Run `python main.py --check-inference` to verify checkpoint/tokenizer/model loading.
+13. Run `python main.py --generate` for one-shot local generation or `python main.py --interactive` for local interactive prompt mode.
+14. Run `python main.py --dashboard`, `python main.py --health-check`, and `python main.py --repair-plan` to inspect project health.
+15. Run `python main.py --run-tests --smoke-tests` to verify the project test foundation.
+16. Run `python main.py --release-prep`, `python main.py --final-release-check`, and `python main.py --archive-plan` before any future distribution or offline archive.

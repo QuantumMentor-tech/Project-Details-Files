@@ -1,0 +1,132 @@
+# MailForge Project Details
+
+- Project ID:
+
+  mailforge
+
+- Project Name:
+
+  MailForge
+
+- Project Type:
+
+  Desktop App
+
+- Project Category / Purpose:
+
+  Email Marketing
+
+- Status:
+
+  Working
+
+- Featured:
+
+  Yes
+
+- Languages:
+
+  * C# (.NET 8) — 55%
+  * XAML (WPF UI) — 20%
+  * SQLite (Database) — 10%
+  * SQL — 5%
+  * JSON (Configuration & Backup) — 5%
+  * Inno Setup Script (Installer) — 3%
+  * PowerShell / Windows Commands (Build & Deployment) — 2%
+
+- Version:
+
+  1.0.0
+
+- Last Updated Date:
+
+  2026-07-07
+
+- Created Year:
+
+  2026
+
+- Short Description:
+
+  A professional AI-powered Windows desktop application for email marketing, outreach automation, campaign management, SMTP delivery, and lead generation.
+
+- Long Description:
+
+  MailForge is a premium Windows desktop email marketing platform designed for freelancers, agencies, SEO professionals, businesses, bloggers, and outreach specialists. Built using C#, .NET 8, WPF, MVVM architecture, and SQLite, it combines contact management, email extraction, campaign management, AI-assisted email writing, reusable templates, SMTP account management, email verification, scheduling, analytics, backups, licensing, and application settings into one professional desktop solution. The application follows enterprise software architecture using dependency injection, repository pattern, service layer architecture, secure credential encryption, asynchronous operations, comprehensive activity logging, and production-ready packaging. MailForge is designed to provide the experience of a premium SaaS email marketing platform while running locally on Windows with complete user control over data.
+
+- Purpose of this Project:
+
+  MailForge was created to replace multiple separate email marketing and outreach tools with one professional Windows desktop application. It allows users to manage the complete email outreach workflow from lead collection to campaign delivery, analysis, and long-term maintenance while keeping all business data under local control.
+
+- Logo Asset Path:
+
+  assets/icons/mailforge-logo.png
+
+- Screenshot Previews:
+
+  assets/screenshots/dashboard.png
+
+  assets/screenshots/contacts.png
+
+  assets/screenshots/campaigns.png
+
+  assets/screenshots/email-composer.png
+
+  assets/screenshots/analytics.png
+
+- Tags / Hashtags:
+
+  email marketing, outreach, SMTP, AI, automation, desktop
+
+- Current Features:
+
+  * Premium dark-themed desktop interface with modern SaaS-inspired UI/UX
+  * Dashboard with KPI cards, quick actions, activity feed, and system overview
+  * Contact & Lead Management with search, filtering, tags, and duplicate detection
+  * Email Extractor supporting multiple data sources
+  * Campaign Management with recipient selection and lifecycle management
+  * Rich Email Composer with personalization variables and live preview
+  * Email Template Management with reusable templates and categories
+  * AI Assistant supporting OpenAI, Gemini, Claude, and DeepSeek providers
+  * Secure SMTP Account Management with encrypted credentials
+  * Email Sending Engine with queue management, retries, and SMTP rotation
+  * Email Verification with syntax, MX, disposable, duplicate, and risk analysis
+  * Campaign Scheduler and Follow-up Automation
+  * Analytics & Reporting Dashboard
+  * Activity History & System Logs
+  * Backup & Restore System
+  * License Management (Free & Pro)
+  * Advanced Application Settings
+  * SQLite database with repository architecture
+  * Secure encryption for API keys and SMTP passwords
+  * Release-ready project architecture using MVVM
+
+- Future Features:
+
+  * Gmail OAuth and Microsoft 365 OAuth integration
+  * Built-in email warm-up system
+  * A/B campaign testing
+  * AI-powered campaign optimization and recommendations
+  * Inbox and reply management
+  * CRM integrations
+  * Team collaboration and workspaces
+  * Cloud synchronization
+  * Automatic application updater
+  * Microsoft Store release
+  * Plugin/Extension marketplace
+  * Multi-language support
+  * Advanced reporting and forecasting
+  * AI-powered campaign advisor
+  * Campaign template marketplace
+
+- How to Use / Installation Guide:
+
+  1. Install MailForge using the Windows installer and launch the application.
+  2. Complete the initial setup, configure application settings, and add AI provider API keys if required.
+  3. Add and validate SMTP accounts for email delivery.
+  4. Import or create contacts manually, then verify email quality before creating campaigns.
+  5. Create email templates or generate content using the AI Assistant.
+  6. Build a campaign, attach recipients and an email template or draft.
+  7. Schedule the campaign or send immediately using the SMTP sending engine.
+  8. Monitor delivery, verification results, analytics, scheduler tasks, and activity logs from the dashboard.
+  9. Regularly create backups and maintain application settings for long-term reliability.

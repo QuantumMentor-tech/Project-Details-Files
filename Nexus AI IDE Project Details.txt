@@ -1,0 +1,104 @@
+- Project ID:
+nexus-ai-ide
+
+- Project Name:
+Nexus AI IDE
+
+- Project Type:
+Desktop App / AI Tool / Developer IDE
+
+-Project Category / Purpose:
+AI Development
+
+-Status:
+Working
+
+-Featured:
+Yes
+
+-Version:
+1.0.0
+
+-Last Updated Date:
+2026-06-26
+
+-Created Year:
+2026
+
+-Short Description:
+Nexus AI IDE is a professional AI-powered desktop development environment for building apps, websites, extensions, APIs, tools, and software projects with AI agents, local files, terminal, Git, testing, debugging, deployment, and offline AI support.
+
+-Long Description:
+Nexus AI IDE is a full professional desktop IDE designed to help developers and creators build complete software projects using AI-assisted workflows. It is planned with an Electron, React, TypeScript, Tailwind CSS, Monaco Editor, Node.js, SQLite, and electron-builder stack. The IDE includes a secure file explorer, advanced code editor, AI chat panel, multiple AI provider support, local AI through Ollama, offline mode, AI agents, diff-based file editing, terminal command approvals, Git integration, MCP tool support, project generation, repository indexing, semantic search, Ask Codebase, Test Runner, Quality Gates, debugger, plugin system, optional cloud sync, collaboration tools, Deployment Assistant, auto-update system, KeyForge licensing, Free/Pro feature gates, and Windows packaging. The project is built around safety-first architecture where all risky actions require approval and the renderer never directly accesses privileged APIs.
+
+-Purpose of this Project:
+This project was built to create a complete AI-powered development cockpit where users can generate, edit, test, debug, package, deploy, and manage software projects from one professional desktop application. It solves the problem of scattered tools by combining coding, AI agents, terminal, Git, local AI, cloud sync, deployment help, licensing, and release management into one secure IDE.
+
+-Logo Asset Path:
+assets/icons/nexus-ai-ide-logo.png
+
+-Screenshot Previews:
+assets/screenshots/nexus-ai-ide-dashboard.png, assets/screenshots/nexus-ai-ide-workspace.png, assets/screenshots/nexus-ai-ide-ai-agent.png
+
+-Tags / Hashtags:
+ai ide, desktop app, developer tool, coding agent, local ai, software builder
+
+-Current Features:
+* Professional Electron + React + TypeScript desktop IDE architecture
+* Secure main/preload/renderer structure with context isolation and safe IPC
+* Dark premium UI layout with dashboard, activity bar, sidebar, editor, AI panel, terminal, and status bar
+* Monaco code editor with tabs, syntax highlighting, settings, shortcuts, and file editing workflow
+* Local file explorer with open folder, create, rename, delete, move, save, and safe trash handling
+* SQLite local database for settings, recent projects, project memory, AI sessions, agent history, and app state
+* Multi-provider AI system for GPT, Claude, Gemini, DeepSeek, Grok/xAI, Ollama, and custom OpenAI-compatible APIs
+* Secure API key storage using encrypted local storage
+* AI chat panel with streaming responses, model selector, context selector, and project-aware responses
+* AI Agent Engine with Planner Agent, Coder Agent, Debug Agent, Review Agent, and Documentation Agent
+* Diff-based AI file editing where agents propose changes and the user approves before applying
+* Integrated terminal using node-pty with command suggestions, risk scanning, and user approval before execution
+* New Project Wizard with templates for websites, extensions, SaaS apps, desktop apps, games, APIs, and WordPress projects
+* Git integration with repository detection, status, changed files, commits, diffs, AI commit message generation, and safe checkpoints
+* MCP Tool System with server manager, tool requests, permission profiles, approval workflow, and safe execution logs
+* Advanced multi-agent workflows with task queue, background-safe runs, pause, resume, cancel, retry, timeline, and decision history
+* Repository indexing with file chunks, FTS search, symbol search, semantic search, local project memory, and Ask Codebase
+* Test Runner and Quality Gates with framework detection, approved test execution, parsed failures, agent test suggestions, and apply-blocking gates
+* Debugger System with launch configurations, debug sessions, breakpoints, runtime logs, call stack, variables, watch expressions, and Debug Agent analysis
+* Extension and Plugin System with plugin manifests, local plugin loader, permissions, audit logs, safe mode, and marketplace placeholder
+* Optional cloud account, encrypted sync, workspace history, and cloud backup vault
+* Collaboration features including shared sessions, comments on files/diffs, team agent logs, and shared project memory
+* Deployment Assistant with target selector, Vercel/Netlify/Render/Docker/VPS/static hosting guides, env checklist, and AI deployment error fixer
+* Local AI and Offline Mode with Ollama integration, local model manager, local embeddings, local semantic search, and no-cloud local-only mode
+* Auto-update system with release channels, update readiness checks, download progress, release notes, and pre-update backup
+* KeyForge license activation, encrypted license cache, offline grace, Free/Pro feature gates, usage limits, and upgrade prompts
+* Final Windows packaging plan using electron-builder NSIS installer, release checks, secret scan, checksums, and production readiness docs
+
+-Future Features:
+* Stripe or payment gateway integration for in-app subscription purchase and billing portal
+* Enterprise organization admin console with team policies, seats, and advanced audit controls
+* Microsoft Store MSIX packaging automation and Store submission workflow
+* Real-time collaborative code editing using CRDT-based shared Monaco editing
+* Remote cloud agent execution for heavy tasks and long-running workflows
+* Full provider API deployment integrations for Vercel, Netlify, Render, and other hosting platforms
+* SSH-based VPS deployment automation with strong approvals and server safety checks
+* Paid plugin marketplace with signed plugins, publisher verification, and plugin auto-updates
+* Advanced local AI features such as model benchmarking, local vision workflows, local speech-to-text, and local text-to-speech
+* Full LM Studio, llama.cpp server, and custom local AI runtime integration
+* Enterprise SSO, team billing, and private release channels
+* Advanced telemetry-free crash reporting and optional local diagnostic export system
+
+-How to Use / Installation Guide:
+1. Start by opening the Nexus AI IDE project folder in your development environment or local AI coding agent.
+2. Read the project backup ZIP or roadmap files first, especially the master local AI agent prompt and Phase 1 to Phase 24 files.
+3. Install Node.js, npm or pnpm, Git, and any required Electron build tools on the Windows machine.
+4. Run the dependency installation command such as npm install or pnpm install.
+5. Start development mode using the project dev script, normally npm run dev or pnpm dev.
+6. Follow the roadmap from Phase 1 Step 1 through Phase 24 Step 84 without skipping phases.
+7. Keep the Electron security model strict by using main process services, preload APIs, and validated IPC for all privileged features.
+8. Build and test each phase before moving to the next phase.
+9. For local AI features, install Ollama separately and pull the required models manually through the Local AI model manager.
+10. For cloud sync and collaboration, configure the selected backend such as Supabase only after the local app foundation is stable.
+11. For licensing, connect the app to the KeyForge backend and test Free, Pro, expired, revoked, and offline grace license states.
+12. For packaging, run typecheck, lint, tests, build, release checks, and electron-builder NSIS packaging.
+13. Before release, scan the packaged output to confirm that no .env files, API keys, service role keys, license admin keys, update tokens, private signing keys, local AI models, or user databases are bundled.
+14. Test the installer on a clean Windows machine, test auto-update using a test feed, test KeyForge activation, and verify Free/Pro gates.
+15. After all QA, security, installer, update, and licensing checks pass, prepare the Version 1.0.0 release candidate.

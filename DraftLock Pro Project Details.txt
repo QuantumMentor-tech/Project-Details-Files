@@ -1,0 +1,77 @@
+- Project ID:
+draftlock-pro
+
+- Project Name:
+DraftLock Pro
+
+- Project Type:
+Desktop App
+
+-Project Category / Purpose:
+Productivity
+
+-Status:
+Will Be Working
+
+-Featured:
+Yes
+
+-Version:
+1.0.0
+
+-Last Updated Date:
+2026-06-26
+
+-Created Year:
+2026
+
+-Short Description:
+DraftLock Pro is a professional offline Windows writing app that helps users complete focused writing sessions with timer goals, word-count goals, safe focus mode, auto-save, export, and local progress tracking.
+
+-Long Description:
+DraftLock Pro is a privacy-first Windows desktop writing productivity app designed to help writers, students, bloggers, researchers, freelancers, and creators finish writing without distractions. The app lets users start focused writing sessions using either a timer goal or a word-count goal. It includes a safe focus-lock experience, pause protocol, emergency recovery, local auto-save, export tools, in-app clipboard rules, word validation, typewriter sounds, retro writing themes, typewriter scrolling, a desktop mini widget, gamification, statistics dashboard, and a complete settings/privacy control center. DraftLock Pro is designed to work offline, store all writing locally, and avoid cloud accounts, telemetry, online analytics, or unsafe system-locking behavior.
+
+-Purpose of this Project:
+This project was built to solve the common problem of distraction, unfinished drafts, and weak writing discipline by giving users a focused, safe, and structured writing environment. DraftLock Pro helps users commit to a writing session, protect their drafts, track progress, and export completed writing without depending on the internet.
+
+-Logo Asset Path:
+assets/icons/draftlock-pro-logo.png
+
+-Screenshot Previews:
+assets/screenshots/draftlock-pro-dashboard.png, assets/screenshots/draftlock-pro-writing-session.png, assets/screenshots/draftlock-pro-statistics.png
+
+-Tags / Hashtags:
+writing, productivity, focus, desktop-app, offline, typewriter
+
+-Current Features:
+* Complete 22-step professional development roadmap prepared for building the app from scratch
+* Final app name selected as DraftLock Pro with professional branding direction
+* Professional logo symbol and text logo generated with transparent background
+* Offline recreate package prepared with all steps, backup files, and local AI agent instructions
+* Planned C# WPF MVVM architecture with local SQLite/JSON storage and privacy-first design
+* Timer-based and word-count-based writing session workflow fully planned
+* Safe focus lock, pause protocol, emergency recovery, and auto-save systems fully planned
+* Export system planned for TXT, Markdown, and optional DOCX files
+* Clipboard rules and word validation systems planned for focused writing integrity
+* Typewriter sounds, retro themes, typewriter scrolling, desktop widget, gamification, and statistics dashboard fully planned
+* Final settings, privacy controls, backup/restore, packaging, installer, and QA release plan completed
+
+-Future Features:
+* Build the full DraftLock Pro Windows desktop app using C# + .NET 8+ + WPF + MVVM
+* Implement SQLite/local JSON database and AppData-based local storage
+* Add real writing editor, timer mode, word-count mode, safe focus mode, pause, emergency recovery, and auto-save
+* Add export system for TXT, Markdown, and DOCX with local export history
+* Add 10 premium retro themes, local sound packs, and typewriter scrolling mode
+* Add desktop mini widget, XP, levels, streaks, badges, statistics dashboard, and backup/restore tools
+* Create portable ZIP, installer package, optional MSIX package, and final release documentation
+* Add real screenshots after the first working UI build is completed
+
+-How to Use / Installation Guide:
+1. Download and unzip the DraftLock Pro offline recreate package.
+2. Open the file named agent_prompts/LOCAL_AGENT_START_HERE.md and give it to your local AI agent.
+3. Give the AI agent docs/ALL_STEPS_SINGLE_FILE.md or start with steps/Step_01_Project_Setup_and_Architecture.md.
+4. Ask the AI agent to build the project step by step from Step 1 to Step 22 without skipping acceptance criteria.
+5. Use the final project name DraftLock Pro everywhere in the app, installer, documentation, icons, and release files.
+6. Keep the app offline-first and local-only: no cloud sync, no accounts, no telemetry, no global keyboard hooks, and no unsafe Windows system blocking.
+7. After implementation, build the portable Windows package and installer using the packaging instructions from Step 22.
+8. Add real screenshots to assets/screenshots/ after the UI is built, then update this project entry if needed.

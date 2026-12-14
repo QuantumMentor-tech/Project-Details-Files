@@ -1,0 +1,90 @@
+- Project ID:
+focuswall-pro
+
+- Project Name:
+FocusWall Pro
+
+- Project Type:
+Chrome Extension / Browser Extension
+
+-Project Category / Purpose:
+Productivity
+
+-Status:
+Will Be Working
+
+-Featured:
+Yes
+
+-Version:
+1.0.0
+
+-Last Updated Date:
+2026-06-26
+
+-Created Year:
+2026
+
+-Short Description:
+FocusWall Pro is a lightweight productivity browser extension that blocks distracting websites and helps users protect their focus.
+
+-Long Description:
+FocusWall Pro is a custom Chromium-based website blocker extension designed for Google Chrome, Microsoft Edge, and Brave. It works like a lightweight browser-level focus firewall, allowing users to manually add distracting websites to a personal blocklist, instantly redirect blocked websites to a clean motivational page, and pause or activate the blocking system with a master toggle. The extension uses Manifest V3, vanilla JavaScript, HTML5, CSS3, chrome.storage.local, and chrome.declarativeNetRequest dynamic rules to provide fast, private, and reliable website blocking without external servers, tracking, analytics, or remote scripts. It also includes a simple popup menu, a full settings dashboard, import/export support, and a professional dark productivity UI.
+
+-Purpose of this Project:
+This project was built to help users reduce digital distractions, manage screen time, and stay focused while browsing. It solves the problem of wasting time on distracting websites by giving users a simple, private, and user-controlled blocking system directly inside their browser.
+
+-Logo Asset Path:
+assets/icons/focuswall-pro-logo.png
+
+-Screenshot Previews:
+assets/screenshots/focuswall-pro-popup.png, assets/screenshots/focuswall-pro-dashboard.png, assets/screenshots/focuswall-pro-blocked-page.png
+
+-Tags / Hashtags:
+productivity, website-blocker, chrome-extension, focus, manifest-v3, browser-tool
+
+-Current Features:
+* Custom website blocklist for adding and removing distracting websites
+* Instant redirect system for blocked websites
+* Master On/Off toggle to activate or pause blocking
+* Simple popup menu with “Block This Current Site” button
+* Manual website input field for quick blocking
+* Full options/settings dashboard
+* Persistent local storage using chrome.storage.local
+* Fast blocking engine using chrome.declarativeNetRequest dynamic rules
+* Clean blocked page with motivational focus message
+* Import and export blocklist as JSON
+* Search/filter blocked websites in dashboard
+* Safe domain validation and duplicate prevention
+* Professional dark UI with blue/violet productivity styling
+* Chrome, Microsoft Edge, and Brave browser compatibility plan
+* Offline rebuild pack with all project steps and prompts
+
+-Future Features:
+* Focus timer mode for blocking websites during timed work sessions
+* Schedule-based blocking for work, study, or sleep hours
+* Password lock to prevent easy disabling
+* Preset blocklists for social media, video, gaming, news, and shopping
+* Local statistics showing how many times blocked sites were attempted
+* Multiple blocked-page themes such as strict mode, student mode, and minimal mode
+* Allowlist mode for deep-focus browsing
+* Cloud sync option for users who want cross-device settings
+* Advanced category-based blocking
+* Store-ready publishing package for Chrome Web Store and Microsoft Edge Add-ons
+
+-How to Use / Installation Guide:
+1. Download or unzip the FocusWall Pro project folder.
+2. Open Google Chrome, Microsoft Edge, or Brave.
+3. Go to the browser extensions page.
+   - Chrome: chrome://extensions/
+   - Edge: edge://extensions/
+   - Brave: brave://extensions/
+4. Enable Developer Mode.
+5. Click “Load unpacked”.
+6. Select the FocusWall Pro extension folder.
+7. Click the FocusWall Pro icon from the browser toolbar.
+8. Use the popup toggle to turn blocking On or Off.
+9. Click “Block This Current Site” to instantly add the active website to your blocklist.
+10. Open the dashboard/options page to manually add, remove, search, import, or export blocked websites.
+11. Visit a blocked website to confirm that it redirects to the FocusWall Pro blocked page.
+12. To rebuild the project from scratch, unzip the offline rebuild pack and give the local AI agent the Master Prompt first, then Step 01 through Step 16 one by one.

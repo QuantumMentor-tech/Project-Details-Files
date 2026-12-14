@@ -1,0 +1,94 @@
+QUANTUM MENTOR-LAB — PROJECT DETAILS ENTRY TEMPLATE
+========================================================================
+INSTRUCTIONS:
+1. Copy the template block below for each project you want to add or update.
+2. Fill in the fields after the colons. Do not change the field names.
+3. Save this file (or separate files) in this folder and tell me.
+========================================================================
+
+- Project ID:
+quantum-forge-toolkit
+
+- Project Name:
+Quantum Forge Toolkit
+
+- Project Type:
+Desktop App / CLI Tool / Windows IT Admin Toolkit / AI-Powered Utility Suite
+
+-Project Category / Purpose:
+IT Administration
+
+-Status:
+Will Be Working
+
+-Featured:
+Yes
+
+-Languages:
+Rust 45%, TypeScript 25%, React/TSX 15%, CSS/Tailwind 7%, JSON 5%, Markdown 3%
+
+-Version:
+0.1.0
+
+-Last Updated Date:
+2026-07-08
+
+-Created Year:
+2026
+
+-Short Description:
+A secure Windows IT administration toolkit with a modern GUI and CLI for troubleshooting, diagnostics, repair planning, automation previews, and safe system maintenance.
+
+-Long Description:
+Quantum Forge Toolkit is a professional Windows IT admin toolkit designed with both GUI and CLI access. It helps users, technicians, and administrators safely preview, diagnose, validate, and run approved troubleshooting workflows for Windows repair, networking, printers, drivers, backups, diagnostics, performance optimization, security review, software deployment, official OS and Office download guidance, recovery/WinPE preparation, automation planning, AI-guided troubleshooting, plugin management, and update management. The project is built around a safe architecture using Rust, Tauri, React, TypeScript, Tailwind, structured JSON catalogs, local logs, risk levels, confirmation gates, and a Safe Command Execution Engine so dangerous actions are blocked, previewed, or guarded before anything runs.
+
+-Purpose of this Project:
+This project was planned to solve the problem of users and IT technicians needing many Windows repair, troubleshooting, deployment, recovery, and maintenance tools in one safe place. It removes the need for beginners to memorize CMD/PowerShell commands by providing guided workflows, previews, dry-runs, risk labels, and confirmation-based actions.
+
+-Logo Asset Path:
+assets/icons/quantum_forge_toolkit_logo_design.png
+
+-Screenshot Previews:
+assets/screenshots/dashboard-preview.png, assets/screenshots/command-library-preview.png, assets/screenshots/repair-center-preview.png, assets/screenshots/ai-assistant-preview.png
+
+-Tags / Hashtags:
+windows, it-admin, repair-toolkit, diagnostics, automation, rust-tauri
+
+-Current Features:
+- Complete 32-phase professional development plan from project vision to final release packaging
+- Rust core architecture with modular crates for config, logging, command registry, executor, AI, plugins, updater, reports, and Windows tools
+- Tauri + React + TypeScript + Tailwind desktop GUI plan with premium dark theme, dashboard, navigation, pages, cards, badges, and status panels
+- Professional `qforge` CLI plan with status, health, dashboard, commands, repair, network, printer, drivers, backup, diagnostics, performance, security, portable, deployment, downloads, recovery, automation, AI, plugins, updates, and logs commands
+- 5000+ command library metadata system with categories, risk levels, schemas, search, filters, favorites, saved filters, and command validation
+- Safe Command Execution Engine design with preview, dry-run, registered-command-only execution, timeout, output redaction, risk policy, and exact confirmation tokens
+- Windows Repair Center and One-Click Repair bundle planning with safe workflows, preflight checks, repair history, blocked critical steps, and confirmation gates
+- Network, printer, driver, backup, diagnostics, performance, security, portable software, deployment, official downloads, recovery, and automation centers planned with strict safety rules
+- AI Troubleshooting Assistant plan with offline guidance, provider abstraction, context preview, redaction, consent gates, safe recommendations, and blocked unsafe requests
+- Plugin System and Plugin SDK plan with manifest-first plugins, permission/capability review, SDK templates, sandbox planning, and plugin execution blocked in foundation release
+- Auto Update System and Version Manager plan with SemVer parsing, release channels, local manifest validation, changelog review, verification preview, rollback preview, and no silent update installation
+- Testing, security review, performance optimization, accessibility review, documentation, installer packaging, release checklist, backup archive, and final release preparation plan
+- Offline master backup ZIP package created with all 32 steps, guides, checklists, recovery instructions, JSON index, previous backup files, and available logo/image assets
+
+-Future Features:
+- Full implementation of the Rust workspace, Tauri GUI, and `qforge` CLI based on the 32-phase plan
+- Real signed Windows installer, optional MSIX/Microsoft Store package, and verified release artifacts
+- Expanded safe command catalog toward 5000+ Windows admin commands and utilities
+- Safe future execution support for selected repair, network, printer, driver, backup, diagnostics, performance, and security workflows
+- Future local SQLite database for faster indexing, search history, profiles, reports, and audit records
+- Future AI provider integrations with strict redaction, user consent, and no direct execution
+- Future WebAssembly-based plugin runtime with sandboxed permissions and signed plugin verification
+- Future official update delivery using signed update metadata, checksum verification, rollback planning, and explicit user approval
+- Future cloud sync or team technician profiles only if privacy, consent, and security rules are fully implemented
+- Future Linux/macOS roadmap after Windows foundation release is stable
+
+-How to Use / Installation Guide:
+1. Download and unzip the offline master prompt pack for Quantum Forge Toolkit.
+2. Open the `00_START_HERE/README_FIRST.md` file to understand the project backup structure and recovery process.
+3. Read `01_MASTER_BACKUP/MASTER_PROJECT_CONTEXT.md` to understand the full project identity, stack, modules, and safety rules.
+4. Give your local AI coding agent `02_AGENT_INSTRUCTIONS/AI_AGENT_INSTRUCTIONS.md` and `02_AGENT_INSTRUCTIONS/SAFETY_AND_LEGAL_RULES.md`.
+5. Start implementation from `03_PHASES/Step_01_Project_Vision_Scope_and_Final_Requirements.md`.
+6. Continue step by step through all files from Step 01 to Step 32 without skipping any phase.
+7. After each phase, ask the local AI agent to create/update the required phase report and run the validation commands mentioned in that phase.
+8. During implementation, keep all dangerous actions preview-first, dry-run capable, risk-labeled, confirmation-gated, locally logged, and routed through the Safe Command Execution Engine.
+9. When all implementation phases are complete, run the final testing, security review, packaging, installer, checksum, documentation, and release steps from Step 31 and Step 32.
+10. Use the release folder, final manifest, backup archive, and publishing instructions to prepare the final Windows release safely.

@@ -1,0 +1,83 @@
+QUANTUM MENTOR SOFTWARES — PROJECT DETAILS ENTRY
+
+- Project ID:
+quantum-mentor-softwares
+
+- Project Name:
+Quantum Mentor Softwares
+
+- Project Type:
+Website
+
+-Project Category / Purpose:
+Software Library
+
+-Status:
+Will Be Working
+
+-Featured:
+No
+
+-Languages:
+HTML 40%, CSS 35%, JavaScript 25%
+
+-Version:
+Planned
+
+-Last Updated Date:
+2026-07-07
+
+-Created Year:
+2026
+
+-Short Description:
+Quantum Mentor Softwares is a planned separate software library website where users will be able to browse, search, filter, and download useful software resources from organized detail pages.
+
+-Long Description:
+Quantum Mentor Softwares is a future separate software download and library website planned as part of the larger Quantum Mentor ecosystem. It is intended to become a large organized software platform where users can explore software by category, platform, license type, tags, version, file size, and purpose. The site may include software cards, detailed software pages, screenshots, system requirements, installation guides, safety notes, request software options, broken-link reporting, and external download buttons that redirect to cloud storage or official sources. Because the software library may grow to hundreds or thousands of entries, it should be built as its own website instead of being placed fully inside Quantum Mentor-Lab. For now, Quantum Mentor-Lab only includes a Softwares Coming Soon page that will later link to this separate website.
+
+-Purpose of this Project:
+This project is planned to create a dedicated software library/download platform separate from Quantum Mentor-Lab. It solves the problem of mixing a large software download system with a project showcase website by giving software resources their own organized platform.
+
+-Logo Asset Path:
+assets/logos/quantum-mentor-softwares-logo.png
+
+-Screenshot Previews:
+assets/screenshots/quantum-mentor-softwares-home.png, assets/screenshots/quantum-mentor-softwares-library.png
+
+-Tags / Hashtags:
+software library, downloads, tools, software hub, resource website, quantum mentor
+
+-Current Features:
+* Project idea and purpose have been defined
+* Decision made to keep the large software library separate from Quantum Mentor-Lab
+* Softwares Coming Soon page planned/added inside Quantum Mentor-Lab
+* Future Visit Software Website button planned for Quantum Mentor-Lab
+* Software website structure and purpose discussed
+* Initial future categories planned, including AI tools, editing tools, developer tools, office tools, utilities, media tools, and productivity tools
+* Legal and safety direction defined for software links
+* Future software data structure discussed for software cards and detail pages
+
+-Future Features:
+* Create a separate full software library website
+* Add software cards with logo, name, short description, category, platform, license, version, file size, and download button
+* Add full software detail pages with screenshots, features, system requirements, installation guide, safety notes, and related software
+* Add search, filters, sorting, pagination, and load-more functionality for large software lists
+* Add categories page for software types
+* Add Request Software page
+* Add Contact, Privacy Policy, Disclaimer, DMCA/Copyright, and Terms pages
+* Add external download buttons for Google Drive, Mega, MediaFire, Dropbox, GitHub Releases, official websites, or other trusted sources
+* Add future admin panel when the software library becomes too large for manual editing
+* Connect the live software website link to the Softwares button/page inside Quantum Mentor-Lab
+
+-How to Use / Installation Guide:
+1. Start a new separate chat for the Quantum Mentor Softwares project.
+2. Paste the full Quantum Mentor Softwares project brief into the new chat.
+3. Ask the agent to confirm what it understands before creating the build plan.
+4. Decide the final project name and design direction.
+5. Build the static version first using HTML, CSS, JavaScript, and a software data file.
+6. Add software cards and detail pages with safe legal download links only.
+7. Add search, filters, categories, sorting, and pagination or load-more functionality.
+8. Add required legal pages such as Privacy Policy, Disclaimer, DMCA/Copyright, and Terms of Use.
+9. Deploy the software website separately on Netlify or another hosting platform.
+10. When the website is live, add its real link to the Softwares Coming Soon page or Visit Software Website button inside Quantum Mentor-Lab.
